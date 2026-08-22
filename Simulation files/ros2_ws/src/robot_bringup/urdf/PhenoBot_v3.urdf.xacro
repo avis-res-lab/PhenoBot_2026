@@ -1,0 +1,76 @@
+<?xml version="1.0"?>
+<robot name="PhenoBot_v3" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:include filename="macros/materials.xacro"/>
+  <xacro:include filename="macros/base_link.xacro"/>
+  <xacro:include filename="macros/wheel.xacro"/>
+
+  <xacro:property name="mesh_directory" value="package://robot_bringup/meshes"/>
+  <xacro:property name="wheel_joint_axis" value="0 1 0"/>
+
+  <xacro:phenobot_base_link mesh_file="${mesh_directory}/base_link.STL"/>
+
+  <xacro:phenobot_wheel
+    name="rf_wheel"
+    mesh_file="${mesh_directory}/rf_wheel.STL"
+    material_name="phenobot_silver"
+    joint_xyz="0.4215 -0.23294 -0.46534"
+    joint_axis="${wheel_joint_axis}"
+    inertial_xyz="-9.6211E-07 -0.0018788 1.497E-06"
+    mass="3.6458"
+    ixx="0.017877"
+    ixy="6.7233E-09"
+    ixz="2.2571E-07"
+    iyy="0.03156"
+    iyz="-6.8333E-09"
+    izz="0.017878"/>
+
+  <xacro:phenobot_wheel
+    name="rb_wheel"
+    mesh_file="${mesh_directory}/rb_wheel.STL"
+    material_name="phenobot_silver"
+    joint_xyz="-0.42154 -0.23285 -0.46534"
+    joint_axis="${wheel_joint_axis}"
+    inertial_xyz="-1.7421E-06 -0.0018788 4.1527E-07"
+    mass="3.6458"
+    ixx="0.017877"
+    ixy="9.5842E-09"
+    ixz="-1.8861E-07"
+    iyy="0.03156"
+    iyz="-2.0296E-10"
+    izz="0.017878"/>
+
+  <xacro:phenobot_wheel
+    name="lf_wheel"
+    mesh_file="${mesh_directory}/lf_wheel.STL"
+    material_name="phenobot_silver"
+    joint_xyz="0.42151 0.23295 -0.46534"
+    joint_axis="${wheel_joint_axis}"
+    inertial_xyz="4.6882E-07 0.0018788 1.7315E-06"
+    mass="3.6458"
+    ixx="0.017878"
+    ixy="4.3624E-09"
+    ixz="-2.9646E-07"
+    iyy="0.03156"
+    iyz="8.5362E-09"
+    izz="0.017878"/>
+
+  <!--
+    The SolidWorks exporter emitted zero mass and inertia for lb_wheel.
+    These values mirror rb_wheel across the XZ plane: terms containing one
+    Y index (the COM Y coordinate, Ixy, and Iyz) therefore change sign.
+  -->
+  <xacro:phenobot_wheel
+    name="lb_wheel"
+    mesh_file="${mesh_directory}/lb_wheel.STL"
+    material_name="phenobot_white"
+    joint_xyz="-0.42148 0.23288 -0.46534"
+    joint_axis="${wheel_joint_axis}"
+    inertial_xyz="-1.7421E-06 0.0018788 4.1527E-07"
+    mass="3.6458"
+    ixx="0.017877"
+    ixy="-9.5842E-09"
+    ixz="-1.8861E-07"
+    iyy="0.03156"
+    iyz="2.0296E-10"
+    izz="0.017878"/>
+</robot>
