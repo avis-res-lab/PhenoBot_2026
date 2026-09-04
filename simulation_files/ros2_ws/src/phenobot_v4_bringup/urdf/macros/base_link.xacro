@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="phenobot_base_link" params="mesh_file base_link_height">
+    <!-- Navigation frame: the projection of base_link onto the ground plane. -->
+    <link name="base_footprint"/>
+
+    <joint name="base_footprint_joint" type="fixed">
+      <origin xyz="0 0 ${base_link_height}" rpy="0 0 0"/>
+      <parent link="base_footprint"/>
+      <child link="base_link"/>
+    </joint>
+
+    <link name="base_link">
+      <inertial>
+        <origin xyz="4.2264E-05 1.8219E-06 -0.16655" rpy="0 0 0"/>
+        <mass value="7.3675"/>
+        <inertia
+          ixx="0.02751"
+          ixy="1.0529E-07"
+          ixz="-1.7914E-08"
+          iyy="0.060712"
+          iyz="-1.3634E-10"
+          izz="0.072883"/>
+      </inertial>
+
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="${mesh_file}"/>
+        </geometry>
+        <material name="phenobot_silver"/>
+      </visual>
+
+      <collision>
+        <!-- A primitive collision is stable and efficient in Gazebo physics. -->
+        <origin xyz="0 0 -0.04305" rpy="0 0 0"/>
+        <geometry>
+          <box size="0.99305 0.61990 0.69570"/>
+        </geometry>
+      </collision>
+    </link>
+  </xacro:macro>
+</robot>

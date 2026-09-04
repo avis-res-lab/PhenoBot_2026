@@ -13,7 +13,7 @@ Visualization Manager:
       Class: rviz_default_plugins/Grid
       Color: 160; 160; 164
       Enabled: true
-      Name: Grid
+      Name: Ground Grid
       Plane: XY
       Plane Cell Count: 10
       Reference Frame: <Fixed Frame>
@@ -29,15 +29,28 @@ Visualization Manager:
         Reliability Policy: Reliable
         Value: /robot_description
       Enabled: true
-      Name: PhenoBot
+      Name: PhenoBot v4
       TF Prefix: ""
       Update Interval: 0
       Value: true
       Visual Enabled: true
+    - Class: rviz_default_plugins/TF
+      Enabled: true
+      Frame Timeout: 15
+      Frames:
+        All Enabled: true
+      Marker Scale: 0.25
+      Name: TF
+      Show Arrows: true
+      Show Axes: true
+      Show Names: true
+      Tree: {}
+      Update Interval: 0
+      Value: true
   Enabled: true
   Global Options:
     Background Color: 48; 48; 48
-    Fixed Frame: base_link
+    Fixed Frame: base_footprint
     Frame Rate: 30
   Name: root
   Tools:
@@ -63,10 +76,10 @@ Visualization Manager:
       Focal Point:
         X: 0
         Y: 0
-        Z: -0.25
+        Z: 0.35
       Name: Current View
       Pitch: 0.45
-      Target Frame: base_link
+      Target Frame: base_footprint
       Yaw: 0.75
 Window Geometry:
   Height: 800

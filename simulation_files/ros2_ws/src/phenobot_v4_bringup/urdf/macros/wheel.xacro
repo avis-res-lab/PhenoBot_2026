@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="phenobot_wheel" params="
+      link_name joint_name mesh_file joint_xyz joint_axis inertial_xyz
+      collision_y wheel_radius wheel_width
+      mass ixx ixy ixz iyy iyz izz">
+    <link name="${link_name}">
+      <inertial>
+        <origin xyz="${inertial_xyz}" rpy="0 0 0"/>
+        <mass value="${mass}"/>
+        <inertia
+          ixx="${ixx}"
+          ixy="${ixy}"
+          ixz="${ixz}"
+          iyy="${iyy}"
+          iyz="${iyz}"
+          izz="${izz}"/>
+      </inertial>
+
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="${mesh_file}"/>
+        </geometry>
+        <material name="phenobot_silver"/>
+      </visual>
+
+      <collision>
+        <!-- URDF cylinders use Z as their axis; rotate it onto the wheel axle. -->
+        <origin xyz="0 ${collision_y} 0" rpy="1.57079632679 0 0"/>
+        <geometry>
+          <cylinder radius="${wheel_radius}" length="${wheel_width}"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <joint name="${joint_name}" type="continuous">
+      <origin xyz="${joint_xyz}" rpy="0 0 0"/>
+      <parent link="base_link"/>
+      <child link="${link_name}"/>
+      <axis xyz="${joint_axis}"/>
+    </joint>
+
+    <!--
+      Four fixed-direction wheels need a small amount of lateral contact slip to
+      turn as a skid-steer. fdir1 is expressed in the collision frame, whose Z
+      axis is parallel to the wheel axle after the cylinder rotation above.
+    -->
+    <gazebo reference="${link_name}">
+      <mu1>1.0</mu1>
+      <mu2>1.0</mu2>
+      <fdir1>0 0 1</fdir1>
+      <collision>
+        <surface>
+          <friction>
+            <ode>
+              <slip1>0.035</slip1>
+              <slip2>0.0</slip2>
+            </ode>
+          </friction>
+        </surface>
+      </collision>
+    </gazebo>
+  </xacro:macro>
+</robot>

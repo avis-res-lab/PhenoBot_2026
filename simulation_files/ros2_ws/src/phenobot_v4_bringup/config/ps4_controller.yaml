@@ -1,0 +1,21 @@
+joy_node:
+  ros__parameters:
+    device_id: 0
+    deadzone: 0.1
+    autorepeat_rate: 20.0
+    sticky_buttons: false
+    coalesce_interval_ms: 1
+
+ps4_teleop:
+  ros__parameters:
+    left_trigger_axis: 2
+    right_trigger_axis: 5
+    yaw_axis: 3
+    deadman_button: 5
+
+    max_linear_speed: 0.5
+    yaw_scale: 1.0
+    yaw_deadzone: 0.1
+
+    joy_timeout: 0.25
+    frame_id: base_footprint

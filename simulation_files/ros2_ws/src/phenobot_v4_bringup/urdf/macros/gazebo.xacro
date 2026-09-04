@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro
+    name="phenobot_gazebo"
+    params="use_ros2_control controllers_file">
+
+    <!-- 
+    <gazebo reference="base_footprint_joint">
+      <preserveFixedJoint>true</preserveFixedJoint>
+    </gazebo> 
+    -->
+
+    <!-- Publish the simulated wheel positions on Gazebo Transport. -->
+    <gazebo>
+      <plugin
+        filename="gz-sim-joint-state-publisher-system"
+        name="gz::sim::systems::JointStatePublisher"/>
+    </gazebo>
+
+    <xacro:if value="${use_ros2_control}">
+      <gazebo>
+        <plugin
+          filename="gz_ros2_control-system"
+          name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+          <parameters>${controllers_file}</parameters>
+        </plugin>
+      </gazebo>
+    </xacro:if>
+  </xacro:macro>
+</robot>

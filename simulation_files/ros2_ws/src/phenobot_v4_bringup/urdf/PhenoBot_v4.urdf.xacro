@@ -1,0 +1,104 @@
+<?xml version="1.0"?>
+<robot name="PhenoBot_v4" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:arg name="use_ros2_control" default="false"/>
+  <xacro:arg name="controllers_file" default=""/>
+
+  <xacro:include filename="macros/materials.xacro"/>
+  <xacro:include filename="macros/base_link.xacro"/>
+  <xacro:include filename="macros/wheel.xacro"/>
+  <xacro:include filename="macros/ros2_control.xacro"/>
+  <xacro:include filename="macros/gazebo.xacro"/>
+
+  <xacro:property
+    name="mesh_directory"
+    value="package://phenobot_v4_bringup/meshes"/>
+
+  <!-- Measured from the exported wheel meshes to their ground contact plane. -->
+  <xacro:property name="base_link_height" value="0.45194"/>
+  <xacro:property name="wheel_radius" value="0.129"/>
+  <xacro:property name="wheel_width" value="0.0989"/>
+
+  <xacro:phenobot_base_link
+    mesh_file="${mesh_directory}/base_link.STL"
+    base_link_height="${base_link_height}"/>
+
+  <xacro:phenobot_wheel
+    link_name="right_front_wheel"
+    joint_name="rf_joint"
+    mesh_file="${mesh_directory}/right_front_wheel.STL"
+    joint_xyz="0.42111 -0.22719 -0.32294"
+    joint_axis="0 1 0"
+    inertial_xyz="-1.2062E-06 -0.0018788 -1.3123E-06"
+    collision_y="-0.00253668"
+    wheel_radius="${wheel_radius}"
+    wheel_width="${wheel_width}"
+    mass="3.6458"
+    ixx="0.017878"
+    ixy="4.8677E-09"
+    ixz="-9.8687E-08"
+    iyy="0.03156"
+    iyz="8.2585E-09"
+    izz="0.017877"/>
+
+  <xacro:phenobot_wheel
+    link_name="left_front_wheel"
+    joint_name="lf_joint"
+    mesh_file="${mesh_directory}/left_front_wheel.STL"
+    joint_xyz="0.42174 0.22719 -0.32294"
+    joint_axis="0 1 0"
+    inertial_xyz="1.6676E-06 0.0018788 6.2956E-07"
+    collision_y="0.00253668"
+    wheel_radius="${wheel_radius}"
+    wheel_width="${wheel_width}"
+    mass="3.6458"
+    ixx="0.017877"
+    ixy="9.4783E-09"
+    ixz="1.2343E-07"
+    iyy="0.03156"
+    iyz="1.4354E-09"
+    izz="0.017878"/>
+
+  <xacro:phenobot_wheel
+    link_name="right_back_wheel"
+    joint_name="rb_joint"
+    mesh_file="${mesh_directory}/right_back_wheel.STL"
+    joint_xyz="-0.42174 -0.22719 -0.32294"
+    joint_axis="0 1 0"
+    inertial_xyz="-1.2062E-06 -0.0018788 -1.3123E-06"
+    collision_y="-0.00253668"
+    wheel_radius="${wheel_radius}"
+    wheel_width="${wheel_width}"
+    mass="3.6458"
+    ixx="0.017878"
+    ixy="4.8677E-09"
+    ixz="-9.8687E-08"
+    iyy="0.03156"
+    iyz="8.2585E-09"
+    izz="0.017877"/>
+
+  <xacro:phenobot_wheel
+    link_name="left_back_wheel"
+    joint_name="lb_joint"
+    mesh_file="${mesh_directory}/left_back_wheel.STL"
+    joint_xyz="-0.42095 0.22723 -0.32294"
+    joint_axis="0 1 0"
+    inertial_xyz="1.6219E-06 0.0018788 7.3942E-07"
+    collision_y="0.00253668"
+    wheel_radius="${wheel_radius}"
+    wheel_width="${wheel_width}"
+    mass="3.6458"
+    ixx="0.017877"
+    ixy="9.3614E-09"
+    ixz="8.6223E-08"
+    iyy="0.03156"
+    iyz="2.0646E-09"
+    izz="0.017878"/>
+
+  <xacro:if value="$(arg use_ros2_control)">
+    <xacro:phenobot_ros2_control/>
+  </xacro:if>
+
+  <xacro:phenobot_gazebo
+    use_ros2_control="$(arg use_ros2_control)"
+    controllers_file="$(arg controllers_file)"/>
+</robot>

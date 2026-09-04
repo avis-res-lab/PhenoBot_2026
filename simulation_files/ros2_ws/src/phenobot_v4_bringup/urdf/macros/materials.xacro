@@ -3,8 +3,4 @@
   <material name="phenobot_silver">
     <color rgba="0.79216 0.81961 0.93333 1"/>
   </material>
-
-  <material name="phenobot_white">
-    <color rgba="1 1 1 1"/>
-  </material>
 </robot>
