@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="PhenoBot_v4">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="4.2264E-05 1.8219E-06 -0.16655"
+        rpy="0 0 0" />
+      <mass
+        value="7.3675" />
+      <inertia
+        ixx="0.02751"
+        ixy="1.0529E-07"
+        ixz="-1.7914E-08"
+        iyy="0.060712"
+        iyz="-1.3634E-10"
+        izz="0.072883" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://PhenoBot_v4/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://PhenoBot_v4/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="right_front_wheel">
+    <inertial>
+      <origin
+        xyz="-1.2062E-06 -0.0018788 -1.3123E-06"
+        rpy="0 0 0" />
+      <mass
+        value="3.6458" />
+      <inertia
+        ixx="0.017878"
+        ixy="4.8677E-09"
+        ixz="-9.8687E-08"
+        iyy="0.03156"
+        iyz="8.2585E-09"
+        izz="0.017877" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://PhenoBot_v4/meshes/right_front_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://PhenoBot_v4/meshes/right_front_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="rf_joint"
+    type="continuous">
+    <origin
+      xyz="0.42111 -0.22719 -0.32294"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="right_front_wheel" />
+    <axis
+      xyz="0 -1 0" />
+  </joint>
+  <link
+    name="left_front_wheel">
+    <inertial>
+      <origin
+        xyz="1.6676E-06 0.0018788 6.2956E-07"
+        rpy="0 0 0" />
+      <mass
+        value="3.6458" />
+      <inertia
+        ixx="0.017877"
+        ixy="9.4783E-09"
+        ixz="1.2343E-07"
+        iyy="0.03156"
+        iyz="1.4354E-09"
+        izz="0.017878" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://PhenoBot_v4/meshes/left_front_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://PhenoBot_v4/meshes/left_front_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="lf_joint"
+    type="continuous">
+    <origin
+      xyz="0.42174 0.22719 -0.32294"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="left_front_wheel" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="right_back_wheel">
+    <inertial>
+      <origin
+        xyz="-1.2062E-06 -0.0018788 -1.3123E-06"
+        rpy="0 0 0" />
+      <mass
+        value="3.6458" />
+      <inertia
+        ixx="0.017878"
+        ixy="4.8677E-09"
+        ixz="-9.8687E-08"
+        iyy="0.03156"
+        iyz="8.2585E-09"
+        izz="0.017877" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://PhenoBot_v4/meshes/right_back_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://PhenoBot_v4/meshes/right_back_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="rb_joint"
+    type="continuous">
+    <origin
+      xyz="-0.42174 -0.22719 -0.32294"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="right_back_wheel" />
+    <axis
+      xyz="0 -1 0" />
+  </joint>
+  <link
+    name="left_back_wheel">
+    <inertial>
+      <origin
+        xyz="1.6219E-06 0.0018788 7.3942E-07"
+        rpy="0 0 0" />
+      <mass
+        value="3.6458" />
+      <inertia
+        ixx="0.017877"
+        ixy="9.3614E-09"
+        ixz="8.6223E-08"
+        iyy="0.03156"
+        iyz="2.0646E-09"
+        izz="0.017878" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://PhenoBot_v4/meshes/left_back_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://PhenoBot_v4/meshes/left_back_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="lb_joint"
+    type="continuous">
+    <origin
+      xyz="-0.42095 0.22723 -0.32294"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="left_back_wheel" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+</robot>
