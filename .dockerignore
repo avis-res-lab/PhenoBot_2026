@@ -1,0 +1,5 @@
+simulation_files/ros2_ws/build
+simulation_files/ros2_ws/install
+simulation_files/ros2_ws/log
+.git
+.vscode
