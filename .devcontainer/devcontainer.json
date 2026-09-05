@@ -2,7 +2,10 @@
   "name": "PhenoBot 2026",
   "build": {
     "dockerfile": "Dockerfile",
-    "context": ".."
+    "context": "..",
+    "args": {
+      "INPUT_GID": "107"
+    }
   },
   "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}/simulation_files/ros2_ws",
   "runArgs": [
@@ -10,7 +13,10 @@
     "--ipc=host",
     "--env=DISPLAY=${localEnv:DISPLAY}",
     "--volume=/tmp/.X11-unix:/tmp/.X11-unix:rw",
-    "--device=/dev/dri"
+    "--device=/dev/dri",
+    "--mount=type=bind,source=/dev/input,target=/dev/input",
+    "--mount=type=bind,source=/run/udev,target=/run/udev,readonly",
+    "--device-cgroup-rule=c 13:* rwm"
   ],
   "remoteUser": "vscode",
   "containerEnv": {
@@ -18,7 +24,7 @@
     "GZ_VERSION": "harmonic",
     "QT_X11_NO_MITSHM": "1"
   },
-  "postCreateCommand": "sudo apt-get update && rosdep update && rosdep install --from-paths src --ignore-src --rosdistro jazzy -r -y",
+  // "postCreateCommand": "sudo apt-get update && rosdep update && rosdep install --from-paths src --ignore-src --rosdistro jazzy -r -y",
   "customizations": {
     "vscode": {
       "extensions": [

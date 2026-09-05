@@ -39,4 +39,10 @@ RUN if getent passwd ${USER_UID} >/dev/null; then \
  && chmod 0440 /etc/sudoers.d/${USERNAME} \
  && rm -rf /var/lib/apt/lists/*
 
+# Match the host input device GID; reuse an existing group if it owns that GID.
+ARG INPUT_GID=107
+RUN (getent group "${INPUT_GID}" >/dev/null \
+     || groupadd --gid "${INPUT_GID}" host-input) \
+ && usermod --append --groups "${INPUT_GID}" "${USERNAME}"
+
 USER ${USERNAME}

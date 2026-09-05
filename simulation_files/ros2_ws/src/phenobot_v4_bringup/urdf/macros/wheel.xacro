@@ -54,7 +54,7 @@
         <surface>
           <friction>
             <ode>
-              <slip1>0.035</slip1>
+              <slip1>0.005</slip1>
               <slip2>0.0</slip2>
             </ode>
           </friction>
