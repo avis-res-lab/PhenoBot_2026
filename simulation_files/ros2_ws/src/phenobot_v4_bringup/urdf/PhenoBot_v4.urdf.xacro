@@ -3,6 +3,7 @@
   <xacro:arg name="use_ros2_control" default="false"/>
   <xacro:arg name="controllers_file" default=""/>
 
+  <xacro:include filename="macros/imu.xacro"/>
   <xacro:include filename="macros/materials.xacro"/>
   <xacro:include filename="macros/base_link.xacro"/>
   <xacro:include filename="macros/wheel.xacro"/>
@@ -93,6 +94,8 @@
     iyy="0.03156"
     iyz="2.0646E-09"
     izz="0.017878"/>
+
+  <xacro:phenobot_imu/>
 
   <xacro:if value="$(arg use_ros2_control)">
     <xacro:phenobot_ros2_control/>

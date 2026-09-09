@@ -1,6 +1,8 @@
 <?xml version="1.0"?>
 <sdf version="1.10">
   <world name="phenobot_world">
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu"/>
+
     <gravity>0 0 -9.80665</gravity>
 
     <physics name="default_physics" type="ignored">

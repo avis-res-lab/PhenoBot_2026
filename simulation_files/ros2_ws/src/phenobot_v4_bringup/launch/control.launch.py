@@ -19,9 +19,7 @@ def generate_launch_description():
     xacro_file = PathJoinSubstitution(
         [package_share, 'urdf', 'PhenoBot_v4.urdf.xacro']
     )
-    controllers_file = PathJoinSubstitution(
-        [package_share, 'config', 'controllers.yaml']
-    )
+    controllers_file = LaunchConfiguration('controllers_file')
     bridge_config = PathJoinSubstitution(
         [package_share, 'config', 'ros_gz_bridge.yaml']
     )
@@ -238,6 +236,13 @@ def generate_launch_description():
 
     return LaunchDescription(
         [
+            DeclareLaunchArgument(
+                'controllers_file',
+                default_value=PathJoinSubstitution(
+                    [package_share, 'config', 'controllers.yaml']
+                ),
+                description='Controller parameter file.',
+            ),
             DeclareLaunchArgument(
                 'x', default_value='0.0', description='Spawn X position.'
             ),

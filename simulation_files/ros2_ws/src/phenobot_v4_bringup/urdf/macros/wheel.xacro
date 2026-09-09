@@ -22,7 +22,7 @@
         <geometry>
           <mesh filename="${mesh_file}"/>
         </geometry>
-        <material name="phenobot_silver"/>
+        <material name="phenobot_wheel_dark_grey"/>
       </visual>
 
       <collision>
