@@ -1,0 +1,9 @@
+builtin_interfaces/Time stamp
+float32 battery_percentage
+bool[4] motor_enabled
+string[4] motor_status
+string imu_status
+string odometry_status
+bool emergency_stop
+string robot_mode
+string fault_message

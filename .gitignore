@@ -3,3 +3,4 @@ simulation_files/ros2_ws/build
 simulation_files/ros2_ws/install
 simulation_files/ros2_ws/log
 simulation_files/ros2_ws/src/phenobot_v4_bringup/scripts/__pycache__
+simulation_files/ros2_ws/src/phenobot_ui/phenobot_ui/__pycache__

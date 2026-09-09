@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>PhenoBot Control</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">PHENOBOT V4</div>
+        <h1>Robot Control</h1>
+      </div>
+      <div class="connection" id="connectionBadge">
+        <span class="dot"></span>
+        <span id="connectionText">Waiting for ROS</span>
+      </div>
+    </header>
+
+    <section class="dashboard-grid">
+      <!-- LEFT SIDE -->
+      <aside class="side-column left-column">
+        <div class="card status-card">
+          <div class="card-title">Robot status</div>
+
+          <div class="battery-row">
+            <div>
+              <div class="label">Battery</div>
+              <div class="battery-number"><span id="batteryValue">--</span><small>%</small></div>
+            </div>
+            <div class="battery-track"><div id="batteryFill" class="battery-fill"></div></div>
+          </div>
+
+          <div class="status-row">
+            <span>Mode</span>
+            <strong id="robotMode">--</strong>
+          </div>
+          <div class="status-row">
+            <span>IMU</span>
+            <span id="imuStatus" class="pill neutral">UNKNOWN</span>
+          </div>
+          <div class="status-row">
+            <span>Odometry</span>
+            <span id="odomStatus" class="pill neutral">UNKNOWN</span>
+          </div>
+          <div class="fault-box" id="faultBox">No active faults</div>
+        </div>
+
+        <div class="card control-card">
+          <div class="card-title">System controls</div>
+          <button class="btn reset" onclick="resetOdometry()">Reset odometry</button>
+          <button class="estop" id="estopButton" onclick="emergencyStop()">
+            <span>EMERGENCY STOP</span>
+            <small>Software stop — demo</small>
+          </button>
+          <div class="toast" id="toast">Ready</div>
+        </div>
+      </aside>
+
+      <!-- CENTRE 3D VIEWER -->
+      <section class="card robot-viewer-card">
+        <div class="viewer-topline">
+          <div>
+            <div class="card-title viewer-title">PhenoBot V4</div>
+            <div class="viewer-subtitle">Live robot overview</div>
+          </div>
+          <button class="viewer-reset" id="resetViewButton" type="button" title="Reset 3D view">Reset view</button>
+        </div>
+
+        <div id="robot3d" class="robot-3d" aria-label="Interactive 3D model of PhenoBot">
+          <div class="model-loading" id="modelLoading">Loading robot model…</div>
+        </div>
+
+        <div class="viewer-footer">
+          <span>Drag to rotate</span>
+          <span>Scroll to zoom</span>
+        </div>
+      </section>
+
+      <!-- RIGHT SIDE -->
+      <aside class="side-column right-column">
+        <div class="card motor-card">
+          <div class="card-title">Drive motors</div>
+          <div class="motor-grid">
+            <div class="motor-tile"><span>LF</span><strong id="motor0">UNKNOWN</strong><small id="motorEnable0">Disabled</small></div>
+            <div class="motor-tile"><span>RF</span><strong id="motor1">UNKNOWN</strong><small id="motorEnable1">Disabled</small></div>
+            <div class="motor-tile"><span>LB</span><strong id="motor2">UNKNOWN</strong><small id="motorEnable2">Disabled</small></div>
+            <div class="motor-tile"><span>RB</span><strong id="motor3">UNKNOWN</strong><small id="motorEnable3">Disabled</small></div>
+          </div>
+
+          <div class="two-button-row">
+            <button class="btn primary" onclick="setMotors(true)">Enable all</button>
+            <button class="btn secondary" onclick="setMotors(false)">Disable all</button>
+          </div>
+        </div>
+
+        <div class="card jog-card">
+          <div class="card-title">Jog</div>
+          <div class="jog-layout">
+            <button class="jog-btn up" onclick="jog('forward')" aria-label="Jog forward">▲</button>
+            <button class="jog-btn left" onclick="jog('left')" aria-label="Jog left">◀</button>
+            <button class="jog-btn right" onclick="jog('right')" aria-label="Jog right">▶</button>
+            <button class="jog-btn down" onclick="jog('backward')" aria-label="Jog backward">▼</button>
+            <div class="jog-center">JOG</div>
+          </div>
+          <label class="amount-control">Distance
+            <select id="jogAmount">
+              <option value="0.05">50 mm</option>
+              <option value="0.10" selected>100 mm</option>
+              <option value="0.20">200 mm</option>
+              <option value="0.50">500 mm</option>
+            </select>
+          </label>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+  <script type="module" src="{{ url_for('static', filename='robot_viewer.js') }}"></script>
+</body>
+</html>

@@ -15,6 +15,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libxrender1 \
     mesa-utils \
     python3-colcon-common-extensions \
+    python3-flask \
     python3-rosdep \
     python3-vcstool \
  && rm -rf /var/lib/apt/lists/*
