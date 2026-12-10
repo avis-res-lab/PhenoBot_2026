@@ -1,6 +1,6 @@
 const $ = (s) => document.querySelector(s);
 
-const groups = { frame: 'Chassis & adjusters', suspension: 'Suspension & guides', carriers: 'Wheel carriers', drivetrain: 'Drive components', wheels: 'Tires & rims' };
+const groups = { frame: 'Chassis & adjusters', suspension: 'Suspension & guides', carriers: 'Wheel carriers', drivetrain: 'Drive components', wheels: 'Tires & rims', fasteners: 'Fasteners' };
 
 const chapters = {
 
@@ -91,6 +91,8 @@ function describe(key, group) {
 
   if (key.includes('motor_mount')) return 'Mounting component for the four-motor wheel-drive architecture.';
 
+  if (key === 'motor') return 'Drive motor mounted at each wheel module, connected to the bevel drive through a hex coupler.';
+
   if (key === 'hex_coupler') return 'Hex coupler at the motor-side drive connection.';
 
   if (key.includes('bearing')) return '6205-named bearing component supporting the wheel shaft; its modeled outer envelope is approximately Ø52 × 15 mm.';
@@ -103,7 +105,7 @@ function describe(key, group) {
 
   if (['main_body', 'second_body', 'adjust_nut', 'component8', 'component9', 'bolt', 'cap', 'nut'].includes(key)) return 'Component of the shock assembly. The shock axis is fixed against rotation and permits 30 mm of translational stroke.';
 
-  return { frame: 'Part of the modular frame assembly.', suspension: 'Part of the guided suspension assembly.', carriers: 'Part of the structural carrier surrounding each wheel.', drivetrain: 'Part of the wheel-drive assembly.', wheels: 'Part of the multi-piece wheel and rim assembly.' }[group];
+  return { frame: 'Part of the modular frame assembly.', suspension: 'Part of the guided suspension assembly.', carriers: 'Part of the structural carrier surrounding each wheel.', drivetrain: 'Part of the wheel-drive assembly.', wheels: 'Part of the multi-piece wheel and rim assembly.' }[group] || '';
 
 }
 

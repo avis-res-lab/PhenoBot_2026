@@ -36,5 +36,9 @@
   "tire": "#4c4c4c",
   "rim_inner_part": "#a59e96",
   "wheel_hub": "#e5eaed",
-  "hex_coupler": "#a58400"
+  "hex_coupler": "#a58400",
+  "motor": "#878c8c",
+  "m4_hex_screw": "#a0a0a0",
+  "m5_hex_screw": "#a0a0a0",
+  "m8_hex_screw": "#a0a0a0"
 }

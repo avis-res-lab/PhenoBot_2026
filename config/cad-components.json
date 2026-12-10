@@ -1,0 +1,212 @@
+{
+  "width_adjustor": {
+    "label": "Width adjustor",
+    "group": "frame",
+    "source": "width_adjustor_v5.2.STEP"
+  },
+  "width_bar": {
+    "label": "Width bar",
+    "group": "frame",
+    "source": "width_bar_v5.2_Default_As Machined_.STEP"
+  },
+  "lower_suspension_mount": {
+    "label": "Lower suspension mount",
+    "group": "suspension",
+    "source": "lower_suspension_mount_v5.2.STEP"
+  },
+  "phs_6_body": {
+    "label": "PHS 6 body",
+    "group": "suspension",
+    "source": "PHS 6 Body_v5.2.STEP"
+  },
+  "phs_6_ball": {
+    "label": "PHS 6 ball",
+    "group": "suspension",
+    "source": "PHS 6 Ball_v5.2.STEP"
+  },
+  "tie_rod_167mm": {
+    "label": "Tie rod 167mm",
+    "group": "suspension",
+    "source": "tie_rod_167mm_v5.2.STEP"
+  },
+  "length_bar": {
+    "label": "Length bar",
+    "group": "frame",
+    "source": "length_bar_v5.2_Default_As Machined_.STEP"
+  },
+  "supporting_link_lower_mount": {
+    "label": "Supporting link lower mount",
+    "group": "suspension",
+    "source": "supporting_link_lower_mount_v5.2.STEP"
+  },
+  "bolt": {
+    "label": "Bolt",
+    "group": "suspension",
+    "source": "Bolt.step.STEP"
+  },
+  "cap": {
+    "label": "Cap",
+    "group": "suspension",
+    "source": "Cap.step.STEP"
+  },
+  "component8": {
+    "label": "Component8",
+    "group": "suspension",
+    "source": "Component8.step.STEP"
+  },
+  "component9": {
+    "label": "Component9",
+    "group": "suspension",
+    "source": "Component9.step.STEP"
+  },
+  "nut": {
+    "label": "Nut",
+    "group": "suspension",
+    "source": "Nut.step.STEP"
+  },
+  "main_body": {
+    "label": "Main body",
+    "group": "suspension",
+    "source": "Main Body.step.STEP"
+  },
+  "second_body": {
+    "label": "Second body",
+    "group": "suspension",
+    "source": "Second Body.step.STEP"
+  },
+  "adjust_nut": {
+    "label": "Adjust nut",
+    "group": "suspension",
+    "source": "Adjust Nut.step.STEP"
+  },
+  "support_link": {
+    "label": "Support link",
+    "group": "suspension",
+    "source": "support_link_v5.2.STEP"
+  },
+  "upper_suspension_bracket": {
+    "label": "Upper suspension bracket",
+    "group": "suspension",
+    "source": "upper_suspension_bracket_v5.2.STEP"
+  },
+  "bearing_6205": {
+    "label": "Bearing 6205",
+    "group": "drivetrain",
+    "source": "bearing_6205.step_v5.2.STEP"
+  },
+  "wheel_shaft": {
+    "label": "Wheel shaft",
+    "group": "drivetrain",
+    "source": "wheel_shaft_v5.2.STEP"
+  },
+  "bevel_pinion": {
+    "label": "Bevel pinion",
+    "group": "drivetrain",
+    "source": "bevel_pinion_v5.2_ISO - Straight bevel pinion 2.5M18PT 54GT 14.5PA 25FW ---18O25H80MD8.0N.STEP"
+  },
+  "bevel_gear": {
+    "label": "Bevel gear",
+    "group": "drivetrain",
+    "source": "bevel_gear_v5.2_ISO - Straight bevel gear 2.5M 54GT 18PT 14.5PA 25FW ---54O25H60MD8.0N.STEP"
+  },
+  "wheel_cover_skeleton_p4": {
+    "label": "Wheel cover skeleton p4",
+    "group": "carriers",
+    "source": "wheel_cover_skeleton_p4_v5.2_Default_As Machined_.STEP"
+  },
+  "upper_connector_wheel_cover": {
+    "label": "Upper connector wheel cover",
+    "group": "carriers",
+    "source": "upper_connector_wheel_cover_v5.2.STEP"
+  },
+  "wheel_cover_skeleton_p1": {
+    "label": "Wheel cover skeleton p1",
+    "group": "carriers",
+    "source": "wheel_cover_skeleton_p1_v5.2_Default_As Machined_.STEP"
+  },
+  "lower_connector_wheel_cover_p1": {
+    "label": "Lower connector wheel cover p1",
+    "group": "carriers",
+    "source": "lower_connector_wheel_cover_p1.STEP"
+  },
+  "upper_connector_wheel_cover_m": {
+    "label": "Upper connector wheel cover m",
+    "group": "carriers",
+    "source": "upper_connector_wheel_cover_M_v5.2.STEP"
+  },
+  "wheel_cover_skeleton_p3": {
+    "label": "Wheel cover skeleton p3",
+    "group": "carriers",
+    "source": "wheel_cover_skeleton_p3_v5.2_Default_As Machined_.STEP"
+  },
+  "wheel_cover_skeleton_p5": {
+    "label": "Wheel cover skeleton p5",
+    "group": "carriers",
+    "source": "wheel_cover_skeleton_p5_v5.2_Default_As Machined_.STEP"
+  },
+  "lower_connector_wheel_cover_p2": {
+    "label": "Lower connector wheel cover p2",
+    "group": "carriers",
+    "source": "lower_connector_wheel_cover_p2_v5.2.STEP"
+  },
+  "wheel_cover_to_motor_mount": {
+    "label": "Wheel cover to motor mount",
+    "group": "drivetrain",
+    "source": "wheel_cover_to_motor_mount_v5.2.STEP"
+  },
+  "wheel_cover_to_motor_mount_m2": {
+    "label": "Wheel cover to motor mount m2",
+    "group": "drivetrain",
+    "source": "wheel_cover_to_motor_mount_M2_v5.2.STEP"
+  },
+  "motor_mount": {
+    "label": "Motor mount",
+    "group": "drivetrain",
+    "source": "motor_mount_v5.2.STEP"
+  },
+  "rim_outer_part": {
+    "label": "Rim outer part",
+    "group": "wheels",
+    "source": "rim_outer_part_v5.2.STEP"
+  },
+  "tire": {
+    "label": "Tire",
+    "group": "wheels",
+    "source": "tire_v5.2.STEP"
+  },
+  "rim_inner_part": {
+    "label": "Rim inner part",
+    "group": "wheels",
+    "source": "rim_inner_part_v5.2.STEP"
+  },
+  "wheel_hub": {
+    "label": "Wheel hub",
+    "group": "drivetrain",
+    "source": "wheel_hub_v5.2.STEP"
+  },
+  "hex_coupler": {
+    "label": "Hex coupler",
+    "group": "drivetrain",
+    "source": "hex_coupler_v5.2.STEP"
+  },
+  "motor": {
+    "label": "Motor",
+    "group": "drivetrain",
+    "source": "motor_v5.2.STEP"
+  },
+  "m4_hex_screw": {
+    "label": "M4 hex screw",
+    "group": "fasteners",
+    "source": "M4_hex_screw.STEP"
+  },
+  "m5_hex_screw": {
+    "label": "M5 hex screw",
+    "group": "fasteners",
+    "source": "M5_hex_screw.STEP"
+  },
+  "m8_hex_screw": {
+    "label": "M8 hex screw",
+    "group": "fasteners",
+    "source": "M8_hex_screw.STEP"
+  }
+}

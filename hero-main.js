@@ -28,7 +28,7 @@ async function start() {
     const geometries = {}, materials = {};
     for (const [key, p] of Object.entries(model.meshes)) { const geometry = new THREE.BufferGeometry(); geometry.setAttribute('position', new THREE.BufferAttribute(new Float32Array(buffer, p.positions.offset, p.positions.count), 3)); geometry.setIndex(new THREE.BufferAttribute(new Uint32Array(buffer, p.indices.offset, p.indices.count), 1)); geometry.computeVertexNormals(); geometry.computeBoundingBox(); geometries[key] = geometry; materials[key] = new THREE.MeshStandardMaterial({ color: colors[key], roughness: p.group === 'wheels' ? .92 : .48, metalness: ['frame', 'drivetrain'].includes(p.group) ? .72 : .02, side: THREE.DoubleSide }); }
     const robot = new THREE.Group(); scene.add(robot); const raw = [];
-    for (const instance of model.instances) { const mesh = new THREE.Mesh(geometries[instance.component], materials[instance.component]); mesh.applyMatrix4(new THREE.Matrix4().fromArray(instance.matrix)); mesh.position.multiplyScalar(.001); mesh.scale.multiplyScalar(.001); mesh.userData = { key: instance.component, assembly: instance.assembly }; mesh.castShadow = true; mesh.receiveShadow = true; robot.add(mesh); raw.push(mesh); }
+    for (const instance of model.instances) { const mesh = new THREE.Mesh(geometries[instance.component], materials[instance.component]); mesh.applyMatrix4(new THREE.Matrix4().fromArray(instance.matrix)); mesh.position.multiplyScalar(.001); mesh.scale.multiplyScalar(.001); mesh.userData = { key: instance.component, assembly: instance.assembly, rotating: instance.rotating }; mesh.castShadow = true; mesh.receiveShadow = true; robot.add(mesh); raw.push(mesh); }
     const bounds = new THREE.Box3().setFromObject(robot), mid = bounds.getCenter(new THREE.Vector3());
     // Measure the transformed tire vertices, not transformed local bounding boxes:
     // a rotated circular tire's box overestimates its radius and would lift the robot.
@@ -38,7 +38,7 @@ async function start() {
     const corners = [];
     for (const tire of raw.filter(m => m.userData.key === 'tire')) {
         const center = geometries.tire.boundingBox.getCenter(new THREE.Vector3()).applyMatrix4(tire.matrix); const group = new THREE.Group(); robot.add(group); const spin = new THREE.Group(); spin.position.copy(center); group.add(spin); const corner = { id: tire.userData.assembly, center, group, spin }; corners.push(corner);
-        for (const mesh of raw.filter(m => m.userData.assembly === corner.id)) { robot.remove(mesh); if (['tire', 'rim_inner_part', 'rim_outer_part', 'wheel_hub', 'bevel_gear'].includes(mesh.userData.key)) { mesh.position.sub(center); spin.add(mesh); } else group.add(mesh); }
+        for (const mesh of raw.filter(m => m.userData.assembly === corner.id)) { robot.remove(mesh); if (mesh.userData.rotating) { mesh.position.sub(center); spin.add(mesh); } else group.add(mesh); }
     }
     // The shock axis remains fixed. Its inner body translates along that axis;
     // spring pieces compress along their own cylindrical axis for the visual loop.
@@ -58,38 +58,71 @@ async function start() {
     const earthGeometry = new THREE.PlaneGeometry(length, width, 110, 90), earthPositions = earthGeometry.attributes.position;
     const soil = new THREE.Mesh(earthGeometry, earthMaterial); soil.receiveShadow = true; scene.add(soil);
     let seed = 82; const random = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
-    // Narrow, folded, curved leaf ribbons rather than flat cartoon leaves.
-    const vertices = [], indices = [], uv = []; const segments = 16;
-    for (let i = 0; i <= segments; i++) { const t = i / segments, w = .055 * Math.pow(Math.sin(Math.PI * t), .7); for (let j = 0; j < 3; j++) { vertices.push(.85 * t, (j - 1) * w, .95 * t - .85 * t * t + (j === 1 ? .014 * Math.sin(Math.PI * t) : 0)); uv.push(j / 2, t); } }
-    for (let i = 0; i < segments; i++)for (let j = 0; j < 2; j++) { const a = i * 3 + j; indices.push(a, a + 3, a + 1, a + 1, a + 3, a + 4); }
-    const leafGeometry = new THREE.BufferGeometry(); leafGeometry.setAttribute('position', new THREE.Float32BufferAttribute(vertices, 3)); leafGeometry.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); leafGeometry.setIndex(indices); leafGeometry.computeVertexNormals();
-    const leafMaterial = new THREE.MeshStandardMaterial({ color: '#6f8153', roughness: .78, side: THREE.DoubleSide });
-    const stemMaterial = new THREE.MeshStandardMaterial({ color: '#7d8959', roughness: .85 }); const grainMaterial = new THREE.MeshStandardMaterial({ color: '#a9ad7a', roughness: .8 });
-    const plants = [];
-    for (const row of [-2.7, -2.1, -1.5, -.95, -.1, .1, .95, 1.5, 2.1, 2.7]) for (let i = 0; i < 43; i++)for (let tiller = 0; tiller < 3; tiller++) {
-        const inner = Math.abs(row) < .2;
-        plants.push({ x: -3 + i * 6 / 43 + (random() - .5) * .12, y: row + (random() - .5) * .14, h: inner ? .11 + random() * .04 : .25 + random() * .20, phase: random() * 6.28, tint: random(), lean: (random() - .5) * .13 });
+    const cropMaterial = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .83, side: THREE.DoubleSide });
+    const cropMeshes = [], cropPlants = [], dummy = new THREE.Object3D(), cropColor = new THREE.Color();
+    for (let variant = 0; variant < 5; variant++) {
+        const positions = [], colors = [], indices = [];
+        for (let tiller = 0; tiller < (variant === 4 ? 3 : 6); tiller++) {
+            const phase = random() * Math.PI * 2, h = .27 + random() * .16, bx = (random() - .5) * .055, by = (random() - .5) * .055;
+            const lean = .025 + random() * .04;
+            // Small tapered stems; all leaves join the same curved stem.
+            for (let ring = 0; ring < 2; ring++) for (let side = 0; side < 6; side++) {
+                const angle = side / 6 * Math.PI * 2, radius = ring ? .00075 : .0015;
+                positions.push(bx + Math.cos(phase) * lean * ring + Math.cos(angle) * radius, by + Math.sin(phase) * lean * ring + Math.sin(angle) * radius, h * ring);
+                cropColor.setHSL(.22, .4, .24); colors.push(cropColor.r, cropColor.g, cropColor.b);
+            }
+            const stemBase = positions.length / 3 - 12;
+            for (let side = 0; side < 6; side++) { const next = (side + 1) % 6; indices.push(stemBase + side, stemBase + next, stemBase + side + 6, stemBase + next, stemBase + next + 6, stemBase + side + 6); }
+            for (let leaf = 0; leaf < (variant === 4 ? 4 : 6); leaf++) {
+                const segments = variant === 4 ? 5 : 10;
+                const base = positions.length / 3, azimuth = phase + leaf * 2.399 + (random() - .5) * .5;
+                const attachment = .08 + leaf * .12, length = .12 + random() * .13, width = .009 + random() * .008;
+                const elevation = .75 + random() * .65, droop = .55 + random() * .45;
+                const hue = .235 + random() * .025, lightness = .12 + random() * .055;
+                for (let step = 0; step <= segments; step++) {
+                    const t = step / segments, reach = length * (Math.sin(t * 1.4) * .7 + .15 * t);
+                    const z = h * attachment + length * (elevation * t - droop * t * t);
+                    const breadth = width * Math.pow(Math.sin(Math.PI * t), .75) * (1 - .35 * t);
+                    const twist = Math.sin(t * 2.4 + phase) * .35;
+                    for (let side = -1; side <= 1; side++) {
+                        const edge = side * breadth * .5;
+                        positions.push(bx + Math.cos(phase) * lean * attachment + Math.cos(azimuth) * reach - Math.sin(azimuth) * edge,
+                            by + Math.sin(phase) * lean * attachment + Math.sin(azimuth) * reach + Math.cos(azimuth) * edge,
+                            z + (side === 0 ? .0012 * Math.sin(Math.PI * t) : edge * twist));
+                        cropColor.setHSL(hue, .62, lightness + (side === 0 ? .045 : .0) + t * .025);
+                        colors.push(cropColor.r, cropColor.g, cropColor.b);
+                    }
+                }
+                for (let step = 0; step < segments; step++) for (let side = 0; side < 2; side++) { const a = base + step * 3 + side; indices.push(a, a + 3, a + 1, a + 1, a + 3, a + 4); }
+            }
+        }
+        const geometry = new THREE.BufferGeometry(); geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3)); geometry.setAttribute('color', new THREE.Float32BufferAttribute(colors, 3)); geometry.setIndex(indices); geometry.computeVertexNormals();
+        const mesh = new THREE.InstancedMesh(geometry, cropMaterial, variant === 4 ? 5000 : 500); mesh.count = 0; mesh.castShadow = variant !== 4; mesh.receiveShadow = true; mesh.frustumCulled = false; scene.add(mesh); cropMeshes.push(mesh);
     }
-    const stems = new THREE.InstancedMesh(new THREE.CylinderGeometry(.001, .0017, 1, 5), stemMaterial, plants.length);
-    const leaves = new THREE.InstancedMesh(leafGeometry, leafMaterial, plants.length * 4);
-    const grainGeometry = new THREE.SphereGeometry(1, 5, 4); const grains = new THREE.InstancedMesh(grainGeometry, grainMaterial, plants.length * 16);
-    const awns = new THREE.InstancedMesh(new THREE.CylinderGeometry(.00012, .00024, 1, 3), grainMaterial, plants.length * 8);
-    scene.add(stems, leaves, grains, awns); leaves.castShadow = true; stems.castShadow = true; grains.castShadow = true;
-    const dummy = new THREE.Object3D(); const grainColor = new THREE.Color();
-    for (let i = 0; i < plants.length; i++) { const p = plants[i]; for (let j = 0; j < 4; j++)leaves.setColorAt(i * 4 + j, grainColor.setHSL(.2 + p.tint * .035, .18 + random() * .12, .35 + random() * .15)); for (let j = 0; j < 16; j++)grains.setColorAt(i * 16 + j, grainColor.setHSL(.17 + p.tint * .04, .18, .55 + random() * .14)); }
-    // Fine seed heads and awns, irregular spacing, and a restrained breeze.
+    // Paired planted rows form 0.8 m beds; open aisles align with the wheel centers.
+    const rows = [];
+    for (let bed = -3; bed <= 3; bed++) for (const offset of [-.045, .045]) rows.push(bed * .8 + offset);
+    for (const row of rows) for (let i = 0; i < 60; i++) {
+        const mesh = cropMeshes[Math.floor(random() * 4)], index = mesh.count++;
+        const plant = { mesh, index, x: -3 + i * .1 + (random() - .5) * .045, y: row + (random() - .5) * .02,
+            scale: (Math.abs(row) < .2 ? .64 : .82) + random() * .22, angle: random() * Math.PI * 2, phase: random() * Math.PI * 2, span: 6 };
+        cropPlants.push(plant); mesh.setColorAt(index, cropColor.setHSL(.22, .10, .75 + random() * .18));
+    }
+    // Continue the same planted beds and soil aisles into the distance.
+    for (let bed = -15; bed <= 15; bed++) for (const offset of [-.045, .045]) for (let i = 0; i < 80; i++) {
+        const x = -12 + i * .3, y = bed * .8 + offset;
+        if (Math.abs(x) < 3.2 && Math.abs(y) < 2.9) continue;
+        const mesh = cropMeshes[4], index = mesh.count++;
+        cropPlants.push({ mesh, index, x: x + (random() - .5) * .08, y: y + (random() - .5) * .02, scale: .82 + random() * .22, angle: random() * Math.PI * 2, phase: random() * Math.PI * 2, span: 24 });
+        mesh.setColorAt(index, cropColor.setHSL(.23, .1, .8 + random() * .12));
+    }
     function field(distance, time) {
         for (let i = 0; i < earthPositions.count; i++) { const x = earthPositions.getX(i), y = earthPositions.getY(i); earthPositions.setZ(i, height(x + distance, y)); } earthPositions.needsUpdate = true; earthGeometry.computeVertexNormals(); soilColor.offset.x = distance / 1.3; soilNormal.offset.x = distance / 1.3; soilRoughness.offset.x = distance / 1.3; for (const t of floorMaps) t.offset.x = (3 - 40 + distance) / 1.3;
-        plants.forEach((p, i) => {
-            const x = THREE.MathUtils.euclideanModulo(p.x - distance + 3, 6) - 3, z = height(x + distance, p.y), sway = Math.sin(time * .75 + p.phase) * .022, lean = p.lean + sway;
-            dummy.position.set(x, p.y, z + p.h / 2); dummy.rotation.set(Math.PI / 2, lean, 0); dummy.scale.set(1, p.h, 1); dummy.updateMatrix(); stems.setMatrixAt(i, dummy.matrix);
-            for (let j = 0; j < 4; j++) { dummy.position.set(x + lean * p.h * (j * .12), p.y, z + p.h * (.13 + j * .17)); dummy.rotation.set(0, lean, p.phase + j * 2.5); dummy.scale.setScalar(p.h * (.32 + j * .015)); dummy.updateMatrix(); leaves.setMatrixAt(i * 4 + j, dummy.matrix); }
-            for (let j = 0; j < 16; j++) {
-                const level = Math.floor(j / 2), sign = j % 2 ? 1 : -1;
-                dummy.position.set(x + lean * p.h + sign * .0038, p.y, z + p.h + level * .005); dummy.rotation.set(0, sign * .45, p.phase); dummy.scale.set(.0038, .0025, .007); dummy.updateMatrix(); grains.setMatrixAt(i * 16 + j, dummy.matrix);
-            }
-            for (let j = 0; j < 8; j++) { const sign = j % 2 ? 1 : -1; dummy.position.set(x + lean * p.h + sign * .009, p.y, z + p.h + j * .004 + .018); dummy.rotation.set(Math.PI / 2, sign * .22, p.phase); dummy.scale.set(1, .035 + p.h * .02, 1); dummy.updateMatrix(); awns.setMatrixAt(i * 8 + j, dummy.matrix); }
-        }); for (const mesh of [stems, leaves, grains, awns]) mesh.instanceMatrix.needsUpdate = true;
+        for (const p of cropPlants) {
+            const x = THREE.MathUtils.euclideanModulo(p.x - distance + p.span / 2, p.span) - p.span / 2;
+            dummy.position.set(x, p.y, height(x + distance, p.y)); dummy.rotation.set(Math.sin(time * .8 + p.phase) * .018, Math.sin(time * .7 + p.phase) * .025, p.angle); dummy.scale.set(p.scale * .8, p.scale * .8, p.scale); dummy.updateMatrix(); p.mesh.setMatrixAt(p.index, dummy.matrix);
+        }
+        for (const mesh of cropMeshes) mesh.instanceMatrix.needsUpdate = true;
     }
     function resize() { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix(); positionCamera(); }
     function positionCamera() { const ratio = Math.max(1, .95 / camera.aspect); camera.position.set(...(sideView ? [.1, 2.8, 1.0] : [1.55, 2.3, 1.13])).multiplyScalar(ratio); camera.lookAt(target); }
