@@ -1,2 +1,2 @@
 # PhenoBot_2026
-This is the UGC approved project for an agricultural rover designed specifically for Bangladeshi terrain.
+Here are all the design files for each iteration of the robot. Currently this repository has v5.2, which is the latest.
