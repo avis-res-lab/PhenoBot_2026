@@ -1,0 +1,5342 @@
+{
+    "meshes": {
+        "width_adjustor": {
+            "label": "Width adjustor",
+            "group": "frame",
+            "positions": {
+                "offset": 0,
+                "count": 6828
+            },
+            "indices": {
+                "offset": 27312,
+                "count": 6696
+            },
+            "source": "width_adjustor_v5.2.STEP"
+        },
+        "width_bar": {
+            "label": "Width bar",
+            "group": "frame",
+            "positions": {
+                "offset": 54096,
+                "count": 14064
+            },
+            "indices": {
+                "offset": 110352,
+                "count": 12384
+            },
+            "source": "width_bar_v5.2_Default_As Machined_.STEP"
+        },
+        "lower_suspension_mount": {
+            "label": "Lower suspension mount",
+            "group": "suspension",
+            "positions": {
+                "offset": 159888,
+                "count": 9780
+            },
+            "indices": {
+                "offset": 199008,
+                "count": 11526
+            },
+            "source": "lower_suspension_mount_v5.2.STEP"
+        },
+        "phs_6_body": {
+            "label": "PHS 6 body",
+            "group": "suspension",
+            "positions": {
+                "offset": 245112,
+                "count": 6150
+            },
+            "indices": {
+                "offset": 269712,
+                "count": 7506
+            },
+            "source": "PHS 6 Body_v5.2.STEP"
+        },
+        "phs_6_ball": {
+            "label": "PHS 6 ball",
+            "group": "suspension",
+            "positions": {
+                "offset": 299736,
+                "count": 3576
+            },
+            "indices": {
+                "offset": 314040,
+                "count": 5328
+            },
+            "source": "PHS 6 Ball_v5.2.STEP"
+        },
+        "tie_rod_167mm": {
+            "label": "Tie rod 167mm",
+            "group": "suspension",
+            "positions": {
+                "offset": 335352,
+                "count": 1140
+            },
+            "indices": {
+                "offset": 339912,
+                "count": 1068
+            },
+            "source": "tie_rod_167mm_v5.2.STEP"
+        },
+        "length_bar": {
+            "label": "Length bar",
+            "group": "frame",
+            "positions": {
+                "offset": 344184,
+                "count": 2400
+            },
+            "indices": {
+                "offset": 353784,
+                "count": 1944
+            },
+            "source": "length_bar_v5.2_Default_As Machined_.STEP"
+        },
+        "supporting_link_lower_mount": {
+            "label": "Supporting link lower mount",
+            "group": "suspension",
+            "positions": {
+                "offset": 361560,
+                "count": 4584
+            },
+            "indices": {
+                "offset": 379896,
+                "count": 4440
+            },
+            "source": "supporting_link_lower_mount_v5.2.STEP"
+        },
+        "bolt": {
+            "label": "Bolt",
+            "group": "suspension",
+            "positions": {
+                "offset": 397656,
+                "count": 3768
+            },
+            "indices": {
+                "offset": 412728,
+                "count": 5340
+            },
+            "source": "Bolt.step.STEP"
+        },
+        "cap": {
+            "label": "Cap",
+            "group": "suspension",
+            "positions": {
+                "offset": 434088,
+                "count": 4470
+            },
+            "indices": {
+                "offset": 451968,
+                "count": 6540
+            },
+            "source": "Cap.step.STEP"
+        },
+        "component8": {
+            "label": "Component8",
+            "group": "suspension",
+            "positions": {
+                "offset": 478128,
+                "count": 14436
+            },
+            "indices": {
+                "offset": 535872,
+                "count": 26244
+            },
+            "source": "Component8.step.STEP"
+        },
+        "component9": {
+            "label": "Component9",
+            "group": "suspension",
+            "positions": {
+                "offset": 640848,
+                "count": 19725
+            },
+            "indices": {
+                "offset": 719748,
+                "count": 36228
+            },
+            "source": "Component9.step.STEP"
+        },
+        "nut": {
+            "label": "Nut",
+            "group": "suspension",
+            "positions": {
+                "offset": 864660,
+                "count": 2436
+            },
+            "indices": {
+                "offset": 874404,
+                "count": 2340
+            },
+            "source": "Nut.step.STEP"
+        },
+        "main_body": {
+            "label": "Main body",
+            "group": "suspension",
+            "positions": {
+                "offset": 883764,
+                "count": 16302
+            },
+            "indices": {
+                "offset": 948972,
+                "count": 21696
+            },
+            "source": "Main Body.step.STEP"
+        },
+        "second_body": {
+            "label": "Second body",
+            "group": "suspension",
+            "positions": {
+                "offset": 1035756,
+                "count": 13008
+            },
+            "indices": {
+                "offset": 1087788,
+                "count": 17316
+            },
+            "source": "Second Body.step.STEP"
+        },
+        "adjust_nut": {
+            "label": "Adjust nut",
+            "group": "suspension",
+            "positions": {
+                "offset": 1157052,
+                "count": 6756
+            },
+            "indices": {
+                "offset": 1184076,
+                "count": 7578
+            },
+            "source": "Adjust Nut.step.STEP"
+        },
+        "support_link": {
+            "label": "Support link",
+            "group": "suspension",
+            "positions": {
+                "offset": 1214388,
+                "count": 6834
+            },
+            "indices": {
+                "offset": 1241724,
+                "count": 6420
+            },
+            "source": "support_link_v5.2.STEP"
+        },
+        "upper_suspension_bracket": {
+            "label": "Upper suspension bracket",
+            "group": "suspension",
+            "positions": {
+                "offset": 1267404,
+                "count": 8562
+            },
+            "indices": {
+                "offset": 1301652,
+                "count": 9930
+            },
+            "source": "upper_suspension_bracket_v5.2.STEP"
+        },
+        "bearing_6205": {
+            "label": "Bearing 6205",
+            "group": "drivetrain",
+            "positions": {
+                "offset": 1341372,
+                "count": 133686
+            },
+            "indices": {
+                "offset": 1876116,
+                "count": 185754
+            },
+            "source": "bearing_6205.step_v5.2.STEP"
+        },
+        "wheel_shaft": {
+            "label": "Wheel shaft",
+            "group": "drivetrain",
+            "positions": {
+                "offset": 2619132,
+                "count": 516
+            },
+            "indices": {
+                "offset": 2621196,
+                "count": 492
+            },
+            "source": "wheel_shaft_v5.2.STEP"
+        },
+        "bevel_pinion": {
+            "label": "Bevel pinion",
+            "group": "drivetrain",
+            "positions": {
+                "offset": 2623164,
+                "count": 10629
+            },
+            "indices": {
+                "offset": 2665680,
+                "count": 11766
+            },
+            "source": "bevel_pinion_v5.2_ISO - Straight bevel pinion 2.5M18PT 54GT 14.5PA 25FW ---18O25H80MD8.0N.STEP"
+        },
+        "bevel_gear": {
+            "label": "Bevel gear",
+            "group": "drivetrain",
+            "positions": {
+                "offset": 2712744,
+                "count": 27141
+            },
+            "indices": {
+                "offset": 2821308,
+                "count": 31146
+            },
+            "source": "bevel_gear_v5.2_ISO - Straight bevel gear 2.5M 54GT 18PT 14.5PA 25FW ---54O25H60MD8.0N.STEP"
+        },
+        "wheel_cover_skeleton_p4": {
+            "label": "Wheel cover skeleton p4",
+            "group": "carriers",
+            "positions": {
+                "offset": 2945892,
+                "count": 8160
+            },
+            "indices": {
+                "offset": 2978532,
+                "count": 7188
+            },
+            "source": "wheel_cover_skeleton_p4_v5.2_Default_As Machined_.STEP"
+        },
+        "upper_connector_wheel_cover": {
+            "label": "Upper connector wheel cover",
+            "group": "carriers",
+            "positions": {
+                "offset": 3007284,
+                "count": 8808
+            },
+            "indices": {
+                "offset": 3042516,
+                "count": 8808
+            },
+            "source": "upper_connector_wheel_cover_v5.2.STEP"
+        },
+        "wheel_cover_skeleton_p1": {
+            "label": "Wheel cover skeleton p1",
+            "group": "carriers",
+            "positions": {
+                "offset": 3077748,
+                "count": 8160
+            },
+            "indices": {
+                "offset": 3110388,
+                "count": 7188
+            },
+            "source": "wheel_cover_skeleton_p1_v5.2_Default_As Machined_.STEP"
+        },
+        "lower_connector_wheel_cover_p1": {
+            "label": "Lower connector wheel cover p1",
+            "group": "carriers",
+            "positions": {
+                "offset": 3139140,
+                "count": 7968
+            },
+            "indices": {
+                "offset": 3171012,
+                "count": 7680
+            },
+            "source": "lower_connector_wheel_cover_p1.STEP"
+        },
+        "upper_connector_wheel_cover_m": {
+            "label": "Upper connector wheel cover m",
+            "group": "carriers",
+            "positions": {
+                "offset": 3201732,
+                "count": 8808
+            },
+            "indices": {
+                "offset": 3236964,
+                "count": 8808
+            },
+            "source": "upper_connector_wheel_cover_M_v5.2.STEP"
+        },
+        "wheel_cover_skeleton_p3": {
+            "label": "Wheel cover skeleton p3",
+            "group": "carriers",
+            "positions": {
+                "offset": 3272196,
+                "count": 8160
+            },
+            "indices": {
+                "offset": 3304836,
+                "count": 7188
+            },
+            "source": "wheel_cover_skeleton_p3_v5.2_Default_As Machined_.STEP"
+        },
+        "wheel_cover_skeleton_p5": {
+            "label": "Wheel cover skeleton p5",
+            "group": "carriers",
+            "positions": {
+                "offset": 3333588,
+                "count": 8160
+            },
+            "indices": {
+                "offset": 3366228,
+                "count": 7188
+            },
+            "source": "wheel_cover_skeleton_p5_v5.2_Default_As Machined_.STEP"
+        },
+        "lower_connector_wheel_cover_p2": {
+            "label": "Lower connector wheel cover p2",
+            "group": "carriers",
+            "positions": {
+                "offset": 3394980,
+                "count": 7998
+            },
+            "indices": {
+                "offset": 3426972,
+                "count": 7692
+            },
+            "source": "lower_connector_wheel_cover_p2_v5.2.STEP"
+        },
+        "wheel_cover_to_motor_mount": {
+            "label": "Wheel cover to motor mount",
+            "group": "drivetrain",
+            "positions": {
+                "offset": 3457740,
+                "count": 3240
+            },
+            "indices": {
+                "offset": 3470700,
+                "count": 3024
+            },
+            "source": "wheel_cover_to_motor_mount_v5.2.STEP"
+        },
+        "wheel_cover_to_motor_mount_m2": {
+            "label": "Wheel cover to motor mount m2",
+            "group": "drivetrain",
+            "positions": {
+                "offset": 3482796,
+                "count": 3240
+            },
+            "indices": {
+                "offset": 3495756,
+                "count": 3024
+            },
+            "source": "wheel_cover_to_motor_mount_M2_v5.2.STEP"
+        },
+        "motor_mount": {
+            "label": "Motor mount",
+            "group": "drivetrain",
+            "positions": {
+                "offset": 3507852,
+                "count": 5520
+            },
+            "indices": {
+                "offset": 3529932,
+                "count": 5376
+            },
+            "source": "motor_mount_v5.2.STEP"
+        },
+        "rim_outer_part": {
+            "label": "Rim outer part",
+            "group": "wheels",
+            "positions": {
+                "offset": 3551436,
+                "count": 20457
+            },
+            "indices": {
+                "offset": 3633264,
+                "count": 33162
+            },
+            "source": "rim_outer_part_v5.2.STEP"
+        },
+        "tire": {
+            "label": "Tire",
+            "group": "wheels",
+            "positions": {
+                "offset": 3765912,
+                "count": 27357
+            },
+            "indices": {
+                "offset": 3875340,
+                "count": 42390
+            },
+            "source": "tire_v5.2.STEP"
+        },
+        "rim_inner_part": {
+            "label": "Rim inner part",
+            "group": "wheels",
+            "positions": {
+                "offset": 4044900,
+                "count": 15054
+            },
+            "indices": {
+                "offset": 4105116,
+                "count": 21132
+            },
+            "source": "rim_inner_part_v5.2.STEP"
+        },
+        "wheel_hub": {
+            "label": "Wheel hub",
+            "group": "drivetrain",
+            "positions": {
+                "offset": 4189644,
+                "count": 8604
+            },
+            "indices": {
+                "offset": 4224060,
+                "count": 8328
+            },
+            "source": "wheel_hub_v5.2.STEP"
+        },
+        "hex_coupler": {
+            "label": "Hex coupler",
+            "group": "drivetrain",
+            "positions": {
+                "offset": 4257372,
+                "count": 12318
+            },
+            "indices": {
+                "offset": 4306644,
+                "count": 12342
+            },
+            "source": "hex_coupler_v5.2.STEP"
+        }
+    },
+    "instances": [
+        {
+            "component": "width_adjustor",
+            "matrix": [
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                304.99999999999994,
+                -375.3658536585366,
+                -25.74999999999997,
+                1.0
+            ],
+            "assembly": "robot/0"
+        },
+        {
+            "component": "width_adjustor",
+            "matrix": [
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -304.99999999999994,
+                -375.3658536585366,
+                -25.74999999999997,
+                1.0
+            ],
+            "assembly": "robot/1"
+        },
+        {
+            "component": "width_adjustor",
+            "matrix": [
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                -304.99999999999994,
+                375.3658536585366,
+                -25.74999999999997,
+                1.0
+            ],
+            "assembly": "robot/2"
+        },
+        {
+            "component": "width_adjustor",
+            "matrix": [
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                304.99999999999994,
+                375.3658536585366,
+                -25.74999999999997,
+                1.0
+            ],
+            "assembly": "robot/3"
+        },
+        {
+            "component": "width_bar",
+            "matrix": [
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                -3.4914813388431334e-15,
+                0.0,
+                -3.4914813388431334e-15,
+                0.0,
+                -1.0,
+                0.0,
+                315.0000000000001,
+                1.793522373208159e-14,
+                -1.2296522594099014e-12,
+                1.0
+            ],
+            "assembly": "robot/4"
+        },
+        {
+            "component": "width_bar",
+            "matrix": [
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                -3.4914813388431334e-15,
+                0.0,
+                -3.4914813388431334e-15,
+                0.0,
+                -1.0,
+                0.0,
+                -294.9500003152147,
+                0.0,
+                8.163329427051248e-13,
+                1.0
+            ],
+            "assembly": "robot/5"
+        },
+        {
+            "component": "lower_suspension_mount",
+            "matrix": [
+                0.0,
+                -1.0,
+                1.1102230246251568e-16,
+                0.0,
+                0.0,
+                1.1102230246251568e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -430.83047344746456,
+                -390.36585365853654,
+                -171.06930899743628,
+                1.0
+            ],
+            "assembly": "robot/6/0"
+        },
+        {
+            "component": "phs_6_body",
+            "matrix": [
+                9.954774890420411e-17,
+                -1.0,
+                -6.43597576776314e-16,
+                0.0,
+                0.7769503460580336,
+                -3.2784084193288273e-16,
+                0.6295618792146671,
+                0.0,
+                -0.6295618792146671,
+                -1.0802677257806579e-15,
+                0.7769503460580336,
+                0.0,
+                -233.3085103817466,
+                -302.86585365853676,
+                -44.636856376436725,
+                1.0
+            ],
+            "assembly": "robot/6/1/0/0"
+        },
+        {
+            "component": "phs_6_ball",
+            "matrix": [
+                9.954774890420411e-17,
+                -1.0,
+                -6.43597576776314e-16,
+                0.0,
+                0.7769503460580336,
+                -3.2784084193288273e-16,
+                0.6295618792146671,
+                0.0,
+                -0.6295618792146671,
+                -1.0802677257806579e-15,
+                0.7769503460580336,
+                0.0,
+                -210.00000000000557,
+                -298.3658536585367,
+                -25.74999999999673,
+                1.0
+            ],
+            "assembly": "robot/6/1/0/1"
+        },
+        {
+            "component": "tie_rod_167mm",
+            "matrix": [
+                9.954774890420438e-17,
+                -1.0,
+                -7.546198792388298e-16,
+                0.0,
+                0.7769503460580334,
+                -3.97736251305923e-16,
+                0.629561879214667,
+                0.0,
+                -0.629561879214667,
+                -9.940089094622463e-16,
+                0.7769503460580334,
+                0.0,
+                -290.4143608170121,
+                -302.86585365853665,
+                -90.90965449871479,
+                1.0
+            ],
+            "assembly": "robot/6/1/1"
+        },
+        {
+            "component": "phs_6_body",
+            "matrix": [
+                -2.428951126438096e-16,
+                1.0,
+                7.494879948163662e-16,
+                0.0,
+                -0.7769503460580336,
+                2.8313162864101175e-16,
+                -0.6295618792146674,
+                0.0,
+                -0.6295618792146674,
+                -9.077500931438353e-16,
+                0.7769503460580336,
+                0.0,
+                -347.52021125227753,
+                -302.8658536585366,
+                -137.18245262099282,
+                1.0
+            ],
+            "assembly": "robot/6/1/2/0"
+        },
+        {
+            "component": "phs_6_ball",
+            "matrix": [
+                -2.428951126438096e-16,
+                1.0,
+                7.494879948163662e-16,
+                0.0,
+                -0.7769503460580336,
+                2.8313162864101175e-16,
+                -0.6295618792146674,
+                0.0,
+                -0.6295618792146674,
+                -9.077500931438353e-16,
+                0.7769503460580336,
+                0.0,
+                -370.8287216340185,
+                -307.36585365853665,
+                -156.06930899743287,
+                1.0
+            ],
+            "assembly": "robot/6/1/2/1"
+        },
+        {
+            "component": "length_bar",
+            "matrix": [
+                0.0,
+                -1.0,
+                1.1102230246251568e-16,
+                0.0,
+                0.0,
+                1.1102230246251568e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                1.1102230246251565e-13,
+                -375.3658536585366,
+                -25.749999999999975,
+                1.0
+            ],
+            "assembly": "robot/6/2"
+        },
+        {
+            "component": "supporting_link_lower_mount",
+            "matrix": [
+                0.0,
+                -1.0,
+                1.1102230246251568e-16,
+                0.0,
+                0.0,
+                1.1102230246251568e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -375.8287216340128,
+                -447.8643203547931,
+                -199.06930899743625,
+                1.0
+            ],
+            "assembly": "robot/6/3"
+        },
+        {
+            "component": "bolt",
+            "matrix": [
+                0.6107234200254894,
+                -2.4130735612532394e-16,
+                0.7918439898315646,
+                0.0,
+                -0.7918439898315646,
+                2.5244399727932847e-16,
+                0.6107234200254894,
+                0.0,
+                -2.5127555360155316e-17,
+                -1.0,
+                3.8077284407813276e-16,
+                0.0,
+                -402.81659017089567,
+                -375.3658536585367,
+                -119.7474251838615,
+                1.0
+            ],
+            "assembly": "robot/6/4/0/0"
+        },
+        {
+            "component": "cap",
+            "matrix": [
+                0.7918439898315646,
+                -1.1683615676130477e-16,
+                -0.6107234200254894,
+                0.0,
+                -0.6107234200254894,
+                6.548267024091366e-17,
+                -0.7918439898315646,
+                0.0,
+                2.5127555360155316e-17,
+                1.0,
+                -3.8077284407813276e-16,
+                0.0,
+                -365.8790281067057,
+                -375.3658536585367,
+                -71.85539163725471,
+                1.0
+            ],
+            "assembly": "robot/6/4/0/1"
+        },
+        {
+            "component": "component8",
+            "matrix": [
+                2.5127555360155313e-17,
+                1.0,
+                -4.917951465406485e-16,
+                0.0,
+                -0.7918439898315648,
+                3.202479175383404e-16,
+                0.6107234200254895,
+                0.0,
+                0.6107234200254895,
+                -3.292196990675291e-16,
+                0.7918439898315648,
+                0.0,
+                -343.87421376321447,
+                -375.3581238227407,
+                -43.32466985074506,
+                1.0
+            ],
+            "assembly": "robot/6/4/0/2/0"
+        },
+        {
+            "component": "component9",
+            "matrix": [
+                2.5127555360155313e-17,
+                1.0,
+                -4.917951465406485e-16,
+                0.0,
+                -0.7918439898315648,
+                3.202479175383404e-16,
+                0.6107234200254895,
+                0.0,
+                0.6107234200254895,
+                -3.292196990675291e-16,
+                0.7918439898315648,
+                0.0,
+                -367.9005577637815,
+                -375.3658536585367,
+                -74.47644080081054,
+                1.0
+            ],
+            "assembly": "robot/6/4/0/2/1"
+        },
+        {
+            "component": "nut",
+            "matrix": [
+                -0.7918439898315646,
+                1.1683615676130477e-16,
+                0.6107234200254894,
+                0.0,
+                -0.6107234200254894,
+                6.548267024091366e-17,
+                -0.7918439898315646,
+                0.0,
+                -2.5127555360155316e-17,
+                -1.0,
+                3.8077284407813276e-16,
+                0.0,
+                -388.953168536317,
+                -375.3658536585367,
+                -101.77256661468498,
+                1.0
+            ],
+            "assembly": "robot/6/4/0/3"
+        },
+        {
+            "component": "main_body",
+            "matrix": [
+                0.6107234200254894,
+                -2.4130735612532394e-16,
+                0.7918439898315646,
+                0.0,
+                -0.7918439898315646,
+                2.5244399727932847e-16,
+                0.6107234200254894,
+                0.0,
+                -2.5127555360155316e-17,
+                -1.0,
+                3.8077284407813276e-16,
+                0.0,
+                -392.0067856364444,
+                -375.3658536585367,
+                -105.7317865638428,
+                1.0
+            ],
+            "assembly": "robot/6/4/0/4"
+        },
+        {
+            "component": "second_body",
+            "matrix": [
+                0.6107234200254894,
+                -2.4130735612532394e-16,
+                0.7918439898315646,
+                0.0,
+                -0.7918439898315646,
+                2.5244399727932847e-16,
+                0.6107234200254894,
+                0.0,
+                -2.5127555360155316e-17,
+                -1.0,
+                3.8077284407813276e-16,
+                0.0,
+                -354.99999999999994,
+                -375.3658536585367,
+                -57.74999999999912,
+                1.0
+            ],
+            "assembly": "robot/6/4/0/5"
+        },
+        {
+            "component": "adjust_nut",
+            "matrix": [
+                -0.7918439898315646,
+                1.1683615676130477e-16,
+                0.6107234200254894,
+                0.0,
+                -0.6107234200254894,
+                6.548267024091366e-17,
+                -0.7918439898315646,
+                0.0,
+                -2.5127555360155316e-17,
+                -1.0,
+                3.8077284407813276e-16,
+                0.0,
+                -405.9461839376894,
+                -375.3658536585367,
+                -123.80515399135764,
+                1.0
+            ],
+            "assembly": "robot/6/4/0/6"
+        },
+        {
+            "component": "support_link",
+            "matrix": [
+                0.0,
+                -1.0,
+                1.1102230246251568e-16,
+                0.0,
+                0.0,
+                1.1102230246251568e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -209.99999999999994,
+                -375.36585365853665,
+                -25.749999999999982,
+                1.0
+            ],
+            "assembly": "robot/6/5"
+        },
+        {
+            "component": "upper_suspension_bracket",
+            "matrix": [
+                0.0,
+                -1.0,
+                1.1102230246251568e-16,
+                0.0,
+                6.982962677686267e-15,
+                -1.1102230246251568e-16,
+                -1.0,
+                0.0,
+                1.0,
+                -7.752645944865431e-31,
+                6.982962677686267e-15,
+                0.0,
+                -354.9999999999998,
+                -390.3658536585282,
+                -42.75000000000243,
+                1.0
+            ],
+            "assembly": "robot/6/6"
+        },
+        {
+            "component": "bearing_6205",
+            "matrix": [
+                0.924880080605624,
+                1.5898186175646295e-15,
+                0.3802589071921055,
+                0.0,
+                -0.3802589071921055,
+                2.0153781588053904e-15,
+                0.924880080605624,
+                0.0,
+                7.821178054939973e-16,
+                -1.0,
+                2.500632751549349e-15,
+                0.0,
+                -435.64501461322186,
+                -321.53016257378954,
+                -439.3000384606296,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "wheel_shaft",
+            "matrix": [
+                0.0,
+                -1.0,
+                2.2204460492503136e-16,
+                0.0,
+                0.0,
+                2.2204460492503136e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.64501461325733,
+                -375.61432035479294,
+                -439.30003846063653,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "bevel_pinion",
+            "matrix": [
+                5.0606578574234664e-17,
+                -2.8618572814988496e-16,
+                -1.0,
+                0.0,
+                0.9998902310624613,
+                0.014816403944882053,
+                4.636078019234321e-17,
+                0.0,
+                0.014816403944882053,
+                -0.9998902310624613,
+                2.819692675164655e-16,
+                0.0,
+                -435.64501461326773,
+                -296.36432035479277,
+                -371.0297164885893,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "bevel_gear",
+            "matrix": [
+                2.1844198116762112e-16,
+                1.0,
+                -1.4740848786811966e-16,
+                0.0,
+                0.005139653312851585,
+                1.462838248291135e-16,
+                0.9999867918946849,
+                0.0,
+                0.9999867918946849,
+                -2.1919672448594243e-16,
+                -0.005139653312851585,
+                0.0,
+                -435.64501461326773,
+                -323.5996992845361,
+                -439.3000384606306,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "wheel_cover_skeleton_p4",
+            "matrix": [
+                3.989863994746656e-17,
+                -1.0,
+                3.71664504728031e-16,
+                0.0,
+                -2.3618972892202045e-33,
+                -3.71664504728031e-16,
+                -1.0,
+                0.0,
+                1.0,
+                3.989863994746656e-17,
+                -1.7190805544617396e-32,
+                0.0,
+                -435.8289401437211,
+                -375.36432035479294,
+                -189.06822709589161,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "upper_connector_wheel_cover",
+            "matrix": [
+                0.0,
+                -1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.57915865342954,
+                -490.364320354793,
+                -188.81714519434684,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "wheel_cover_skeleton_p1",
+            "matrix": [
+                -1.0,
+                -1.0408340855860872e-17,
+                -2.662800535624399e-16,
+                0.0,
+                -2.662800535624399e-16,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                2.0816681711721685e-17,
+                1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                -435.8296177026367,
+                -490.11323845324824,
+                -313.85200034474565,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "lower_connector_wheel_cover_p1",
+            "matrix": [
+                0.0,
+                1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                -436.14632940729246,
+                -490.364320354793,
+                -439.30003846063653,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "upper_connector_wheel_cover_m",
+            "matrix": [
+                0.0,
+                -1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -436.0787216340128,
+                -490.364320354793,
+                -188.81712579435305,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "upper_connector_wheel_cover",
+            "matrix": [
+                0.0,
+                1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.57740683997775,
+                -260.36432035479294,
+                -188.8171257943531,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "wheel_cover_skeleton_p3",
+            "matrix": [
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                0.0,
+                1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                -436.07872163401277,
+                -490.11323845324824,
+                -314.0686590980964,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "wheel_cover_skeleton_p1",
+            "matrix": [
+                1.0,
+                -1.5959455978986628e-16,
+                -6.418476861114181e-17,
+                0.0,
+                6.418476861114189e-17,
+                4.163336342344338e-16,
+                1.0,
+                0.0,
+                -1.3183898417423734e-16,
+                -1.0,
+                4.163336342344338e-16,
+                0.0,
+                -435.82826258480554,
+                -260.61540225633763,
+                -313.85201974473955,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "wheel_cover_skeleton_p3",
+            "matrix": [
+                1.0,
+                1.7989724936055783e-16,
+                2.2204460492503118e-16,
+                0.0,
+                -2.2204460492503128e-16,
+                5.551115123125783e-16,
+                1.0,
+                0.0,
+                1.7989724936055776e-16,
+                -1.0,
+                5.551115123125783e-16,
+                0.0,
+                -435.5774068399777,
+                -260.6154022563377,
+                -314.06865909809653,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "wheel_cover_skeleton_p4",
+            "matrix": [
+                0.0,
+                -1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.8289401437211,
+                -375.36432035479294,
+                -189.06822709589161,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "wheel_cover_skeleton_p5",
+            "matrix": [
+                0.0,
+                -1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.8289401437211,
+                -375.36432035479294,
+                -189.06822709589161,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "upper_connector_wheel_cover_m",
+            "matrix": [
+                0.0,
+                1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.5791586534295,
+                -260.36432035479294,
+                -188.81714519434692,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "wheel_cover_skeleton_p1",
+            "matrix": [
+                0.9999999999999999,
+                3.4694469519535838e-18,
+                -2.723515857283587e-16,
+                0.0,
+                2.723515857283587e-16,
+                2.775557561562892e-16,
+                0.9999999999999999,
+                0.0,
+                3.122502256758253e-17,
+                -1.0,
+                2.7755575615628923e-16,
+                0.0,
+                -435.8282625848056,
+                -490.11321905325445,
+                -313.8520197447395,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "wheel_cover_skeleton_p1",
+            "matrix": [
+                -1.0,
+                -1.942890293094024e-16,
+                -4.969982758673551e-16,
+                0.0,
+                -4.969982758673551e-16,
+                3.8857805861880484e-16,
+                1.0,
+                0.0,
+                -1.9428902930940232e-16,
+                1.0,
+                -3.8857805861880494e-16,
+                0.0,
+                -435.3283029086017,
+                -260.6154216563315,
+                -313.85200034474576,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "lower_connector_wheel_cover_p1",
+            "matrix": [
+                0.0,
+                -1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.5115508801498,
+                -260.36432035479294,
+                -439.30005786063043,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "lower_connector_wheel_cover_p2",
+            "matrix": [
+                0.0,
+                -1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.6450146132574,
+                -260.36432035479294,
+                -439.30003846063653,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "lower_connector_wheel_cover_p2",
+            "matrix": [
+                0.0,
+                1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.51155088014985,
+                -490.36432035479305,
+                -439.3000578606303,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "wheel_cover_to_motor_mount",
+            "matrix": [
+                0.0,
+                -1.0,
+                2.2204460492503136e-16,
+                0.0,
+                0.0,
+                2.2204460492503136e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -437.35272681146944,
+                -260.36432035479294,
+                -301.14880120834704,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "wheel_cover_to_motor_mount_m2",
+            "matrix": [
+                0.0,
+                -1.0,
+                2.2204460492503136e-16,
+                0.0,
+                0.0,
+                2.2204460492503136e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -433.8038413979368,
+                -260.364320354793,
+                -301.14880120834704,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "motor_mount",
+            "matrix": [
+                -1.0,
+                -7.500206615231574e-16,
+                -1.6865336576291933e-15,
+                0.0,
+                7.500206615231569e-16,
+                -1.0,
+                2.9122520789506975e-16,
+                0.0,
+                -1.8530671113229668e-15,
+                2.9122520789506837e-16,
+                1.0,
+                0.0,
+                -435.64501461325744,
+                -265.36432035479584,
+                -313.29993694250726,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "rim_outer_part",
+            "matrix": [
+                -0.7107317253562618,
+                1.1503428713170474e-16,
+                -0.7034631579351623,
+                0.0,
+                2.6264855396114503e-16,
+                1.0,
+                -1.0183670883020753e-16,
+                0.0,
+                0.7034631579351623,
+                -1.7823508838590523e-16,
+                -0.7107317253562618,
+                0.0,
+                -435.6450146132565,
+                -388.09969928453904,
+                -439.30003846063715,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "tire",
+            "matrix": [
+                -0.5737934694784125,
+                2.001200436608159e-16,
+                0.8190000332014196,
+                0.0,
+                -3.4455631819138816e-16,
+                -1.0,
+                9.792074675233192e-17,
+                0.0,
+                0.8190000332014196,
+                -2.1272346581472233e-16,
+                0.5737934694784124,
+                0.0,
+                -435.6450146132564,
+                -393.099699284539,
+                -439.30003846063715,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "rim_inner_part",
+            "matrix": [
+                -0.7034631579352255,
+                1.692311948342118e-16,
+                0.7107317253561993,
+                0.0,
+                2.484134152189592e-16,
+                1.0,
+                -1.0325778244418418e-16,
+                0.0,
+                -0.7107317253561993,
+                1.0391724948062268e-16,
+                -0.7034631579352255,
+                0.0,
+                -435.6450146132565,
+                -408.599699284539,
+                -439.30003846063715,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "rim_outer_part",
+            "matrix": [
+                -0.7107317253562615,
+                1.1503428713172683e-16,
+                -0.7034631579351627,
+                0.0,
+                -2.626485539611892e-16,
+                -1.0,
+                1.0183670883021857e-16,
+                0.0,
+                -0.7034631579351627,
+                1.782350883859454e-16,
+                0.7107317253562615,
+                0.0,
+                -435.6450146132565,
+                -393.09969928453904,
+                -439.3000384606371,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "wheel_hub",
+            "matrix": [
+                -0.7034631579352452,
+                1.3107057813333614e-16,
+                0.7107317253561801,
+                0.0,
+                1.801296915616988e-16,
+                1.0000000000000002,
+                -6.128861726636571e-18,
+                0.0,
+                -0.7107317253561801,
+                1.2371245804675448e-16,
+                -0.7034631579352452,
+                0.0,
+                -435.64501461325733,
+                -408.5996992845391,
+                -439.30003846063653,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "hex_coupler",
+            "matrix": [
+                0.8585221391235426,
+                0.5127764977402304,
+                5.879947245112199e-17,
+                0.0,
+                1.3823996530988131e-16,
+                -1.1678108989585133e-16,
+                -0.9999999999999999,
+                0.0,
+                -0.5127764977402304,
+                0.8585221391235426,
+                -1.711453563658969e-16,
+                0.0,
+                -435.53380448488366,
+                -296.55051523253127,
+                -356.29993694250726,
+                1.0
+            ],
+            "assembly": "robot/6/7"
+        },
+        {
+            "component": "supporting_link_lower_mount",
+            "matrix": [
+                0.0,
+                -1.0,
+                1.1102230246251568e-16,
+                0.0,
+                0.0,
+                1.1102230246251568e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -375.82872163401265,
+                -302.86432035479294,
+                -199.0693089974363,
+                1.0
+            ],
+            "assembly": "robot/6/8"
+        },
+        {
+            "component": "phs_6_body",
+            "matrix": [
+                -4.201445165904541e-31,
+                -1.0,
+                -7.771561172376097e-16,
+                0.0,
+                0.7769503460580338,
+                -4.892678656112837e-16,
+                0.6295618792146666,
+                0.0,
+                -0.6295618792146666,
+                -1.0351057958209353e-15,
+                0.7769503460580338,
+                0.0,
+                -233.30851038174657,
+                -447.8658536585366,
+                -44.636856376436576,
+                1.0
+            ],
+            "assembly": "robot/6/9/0/0"
+        },
+        {
+            "component": "phs_6_ball",
+            "matrix": [
+                -4.201445165904541e-31,
+                -1.0,
+                -7.771561172376097e-16,
+                0.0,
+                0.7769503460580338,
+                -4.892678656112837e-16,
+                0.6295618792146666,
+                0.0,
+                -0.6295618792146666,
+                -1.0351057958209353e-15,
+                0.7769503460580338,
+                0.0,
+                -210.00000000000554,
+                -443.36585365853654,
+                -25.7499999999966,
+                1.0
+            ],
+            "assembly": "robot/6/9/0/1"
+        },
+        {
+            "component": "tie_rod_167mm",
+            "matrix": [
+                -2.1335263788983993e-31,
+                -1.0,
+                -8.881784197001254e-16,
+                0.0,
+                0.7769503460580336,
+                -5.59163274984324e-16,
+                0.6295618792146664,
+                0.0,
+                -0.6295618792146664,
+                -9.488469795025238e-16,
+                0.7769503460580336,
+                0.0,
+                -290.4143608170121,
+                -447.8658536585365,
+                -90.90965449871459,
+                1.0
+            ],
+            "assembly": "robot/6/9/1"
+        },
+        {
+            "component": "phs_6_body",
+            "matrix": [
+                -1.43347363739605e-16,
+                1.0,
+                8.830465352776621e-16,
+                0.0,
+                -0.7769503460580338,
+                4.445586523194127e-16,
+                -0.6295618792146669,
+                0.0,
+                -0.6295618792146669,
+                -8.625881631841128e-16,
+                0.7769503460580338,
+                0.0,
+                -347.52021125227753,
+                -447.86585365853637,
+                -137.1824526209926,
+                1.0
+            ],
+            "assembly": "robot/6/9/2/0"
+        },
+        {
+            "component": "phs_6_ball",
+            "matrix": [
+                -1.43347363739605e-16,
+                1.0,
+                8.830465352776621e-16,
+                0.0,
+                -0.7769503460580338,
+                4.445586523194127e-16,
+                -0.6295618792146669,
+                0.0,
+                -0.6295618792146669,
+                -8.625881631841128e-16,
+                0.7769503460580338,
+                0.0,
+                -370.8287216340185,
+                -452.3658536585364,
+                -156.0693089974326,
+                1.0
+            ],
+            "assembly": "robot/6/9/2/1"
+        },
+        {
+            "component": "wheel_shaft",
+            "matrix": [
+                0.0,
+                -1.0,
+                2.2204460492503136e-16,
+                0.0,
+                0.0,
+                2.2204460492503136e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.6490935935077,
+                -375.61432035479294,
+                -439.3000384606363,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "bearing_6205",
+            "matrix": [
+                0.9328470700583589,
+                9.998320939827898e-16,
+                -0.36027259663140515,
+                0.0,
+                0.36027259663140515,
+                2.140753764928071e-15,
+                0.9328470700583589,
+                0.0,
+                1.6293207758379548e-15,
+                -1.0,
+                1.6656043505332902e-15,
+                0.0,
+                435.6490935934738,
+                -321.5301625737952,
+                -439.3000384606277,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "wheel_cover_skeleton_p5",
+            "matrix": [
+                0.0,
+                -1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.4651680630439,
+                -375.36432035479294,
+                -189.0682270958914,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "upper_connector_wheel_cover",
+            "matrix": [
+                0.0,
+                -1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.7149495533355,
+                -490.364320354793,
+                -188.8171451943466,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "upper_connector_wheel_cover",
+            "matrix": [
+                0.0,
+                1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.7167013667873,
+                -260.36432035479294,
+                -188.81712579435288,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "wheel_cover_skeleton_p3",
+            "matrix": [
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                0.0,
+                1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                435.21538657275227,
+                -490.11323845324824,
+                -314.0686590980962,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "wheel_cover_skeleton_p1",
+            "matrix": [
+                -1.0,
+                -1.0408340855860872e-17,
+                -2.662800535624399e-16,
+                0.0,
+                -2.662800535624399e-16,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                2.0816681711721685e-17,
+                1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                435.4644905041283,
+                -490.11323845324824,
+                -313.8520003447454,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "wheel_cover_skeleton_p4",
+            "matrix": [
+                0.0,
+                -1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.4651680630439,
+                -375.36432035479294,
+                -189.0682270958914,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "wheel_cover_skeleton_p4",
+            "matrix": [
+                3.989863994746656e-17,
+                -1.0,
+                3.71664504728031e-16,
+                0.0,
+                -2.3618972892202045e-33,
+                -3.71664504728031e-16,
+                -1.0,
+                0.0,
+                1.0,
+                3.989863994746656e-17,
+                -1.7190805544617396e-32,
+                0.0,
+                435.4651680630439,
+                -375.36432035479294,
+                -189.0682270958914,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "upper_connector_wheel_cover_m",
+            "matrix": [
+                0.0,
+                -1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.2153865727522,
+                -490.364320354793,
+                -188.81712579435282,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "upper_connector_wheel_cover_m",
+            "matrix": [
+                0.0,
+                1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.71494955333554,
+                -260.36432035479294,
+                -188.8171451943467,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "wheel_cover_skeleton_p3",
+            "matrix": [
+                1.0,
+                1.7989724936055783e-16,
+                2.2204460492503118e-16,
+                0.0,
+                -2.2204460492503128e-16,
+                5.551115123125783e-16,
+                1.0,
+                0.0,
+                1.7989724936055776e-16,
+                -1.0,
+                5.551115123125783e-16,
+                0.0,
+                435.71670136678733,
+                -260.6154022563377,
+                -314.0686590980963,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "wheel_cover_skeleton_p1",
+            "matrix": [
+                0.9999999999999999,
+                3.4694469519535838e-18,
+                -2.723515857283587e-16,
+                0.0,
+                2.723515857283587e-16,
+                2.775557561562892e-16,
+                0.9999999999999999,
+                0.0,
+                3.122502256758253e-17,
+                -1.0,
+                2.7755575615628923e-16,
+                0.0,
+                435.46584562195943,
+                -490.11321905325445,
+                -313.85201974473927,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "lower_connector_wheel_cover_p1",
+            "matrix": [
+                0.0,
+                1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.1477787994726,
+                -490.364320354793,
+                -439.3000384606363,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "wheel_cover_skeleton_p1",
+            "matrix": [
+                1.0,
+                -1.5959455978986628e-16,
+                -6.418476861114181e-17,
+                0.0,
+                6.418476861114189e-17,
+                4.163336342344338e-16,
+                1.0,
+                0.0,
+                -1.3183898417423734e-16,
+                -1.0,
+                4.163336342344338e-16,
+                0.0,
+                435.4658456219595,
+                -260.61540225633763,
+                -313.8520197447393,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "wheel_cover_skeleton_p1",
+            "matrix": [
+                -1.0,
+                -1.942890293094024e-16,
+                -4.969982758673551e-16,
+                0.0,
+                -4.969982758673551e-16,
+                3.8857805861880484e-16,
+                1.0,
+                0.0,
+                -1.9428902930940232e-16,
+                1.0,
+                -3.8857805861880494e-16,
+                0.0,
+                435.96580529816333,
+                -260.6154216563315,
+                -313.85200034474553,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "lower_connector_wheel_cover_p1",
+            "matrix": [
+                0.0,
+                -1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.78255732661523,
+                -260.36432035479294,
+                -439.3000578606302,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "lower_connector_wheel_cover_p2",
+            "matrix": [
+                0.0,
+                1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.7825573266152,
+                -490.36432035479305,
+                -439.3000578606301,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "lower_connector_wheel_cover_p2",
+            "matrix": [
+                0.0,
+                -1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.64909359350764,
+                -260.36432035479294,
+                -439.3000384606363,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "wheel_cover_to_motor_mount_m2",
+            "matrix": [
+                0.0,
+                -1.0,
+                2.2204460492503136e-16,
+                0.0,
+                0.0,
+                2.2204460492503136e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                437.4902668088282,
+                -260.364320354793,
+                -301.1488012083468,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "wheel_cover_to_motor_mount",
+            "matrix": [
+                0.0,
+                -1.0,
+                2.2204460492503136e-16,
+                0.0,
+                0.0,
+                2.2204460492503136e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                433.9413813952956,
+                -260.36432035479294,
+                -301.1488012083468,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "bevel_gear",
+            "matrix": [
+                2.1844198116760332e-16,
+                1.0,
+                -1.4740848786812405e-16,
+                0.0,
+                0.6916535002710316,
+                -4.462340393368758e-17,
+                0.7222294895411225,
+                0.0,
+                0.7222294895411225,
+                -2.597208371566778e-16,
+                -0.6916535002710316,
+                0.0,
+                435.64909359351225,
+                -323.5996992845302,
+                -439.30003846066,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "bevel_pinion",
+            "matrix": [
+                1.638722205125313e-15,
+                3.027770615162152e-15,
+                -1.0,
+                0.0,
+                -0.6593317126453037,
+                0.7518521747658982,
+                1.1959744036467842e-15,
+                0.0,
+                0.7518521747658982,
+                0.6593317126453037,
+                3.228382038952621e-15,
+                0.0,
+                435.64909359352504,
+                -296.36432035479874,
+                -371.0297164885951,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "rim_outer_part",
+            "matrix": [
+                -0.9997662499004869,
+                -2.819542880059104e-15,
+                -0.02162048935424704,
+                0.0,
+                -2.8048944540717108e-15,
+                1.0,
+                -7.078503217194555e-16,
+                0.0,
+                0.02162048935424704,
+                -4.250489689757359e-16,
+                -0.9997662499004869,
+                0.0,
+                435.6490935934835,
+                -388.0996992845303,
+                -439.3000384606289,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "tire",
+            "matrix": [
+                0.1469717761366247,
+                9.373695580123432e-16,
+                0.9891406861610971,
+                0.0,
+                2.7427539450771805e-15,
+                -1.0,
+                7.61355216281478e-16,
+                0.0,
+                0.9891406861610971,
+                2.6384382965968515e-15,
+                -0.14697177613662474,
+                0.0,
+                435.64909359348354,
+                -393.09969928453023,
+                -439.30003846062897,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "rim_inner_part",
+            "matrix": [
+                -0.021620489354335894,
+                4.1604507542378167e-16,
+                0.999766249900485,
+                0.0,
+                -2.8162035616988006e-15,
+                1.0,
+                -6.990888886229523e-16,
+                0.0,
+                -0.999766249900485,
+                -2.8306599177102067e-15,
+                -0.021620489354335894,
+                0.0,
+                435.64909359348354,
+                -408.5996992845303,
+                -439.3000384606289,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "rim_outer_part",
+            "matrix": [
+                -0.9997662499004869,
+                -2.8195428800590805e-15,
+                -0.021620489354247485,
+                0.0,
+                2.804894454071687e-15,
+                -1.0,
+                7.078503217194951e-16,
+                0.0,
+                -0.021620489354247485,
+                4.2504896897577476e-16,
+                0.9997662499004869,
+                0.0,
+                435.64909359348354,
+                -393.0996992845303,
+                -439.3000384606289,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "wheel_hub",
+            "matrix": [
+                -0.021620489354362917,
+                6.942663243822923e-16,
+                0.9997662499004846,
+                0.0,
+                -1.1091029823773673e-15,
+                1.0000000000000002,
+                -7.184136028568356e-16,
+                0.0,
+                -0.9997662499004846,
+                -1.1243761830974592e-15,
+                -0.021620489354362917,
+                0.0,
+                435.64909359348394,
+                -408.59969928453035,
+                -439.3000384606283,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "motor_mount",
+            "matrix": [
+                -1.0,
+                -7.500206615231574e-16,
+                -1.6865336576291933e-15,
+                0.0,
+                7.500206615231569e-16,
+                -1.0,
+                2.9122520789506975e-16,
+                0.0,
+                -1.8530671113229668e-15,
+                2.9122520789506837e-16,
+                1.0,
+                0.0,
+                435.6490935935076,
+                -265.36432035479584,
+                -313.29993694250703,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "hex_coupler",
+            "matrix": [
+                -0.9469241000544839,
+                0.3214572269151924,
+                -1.5300895822857705e-15,
+                0.0,
+                1.1833669810460095e-15,
+                -1.273982459982551e-15,
+                -0.9999999999999997,
+                0.0,
+                -0.3214572269151924,
+                -0.9469241000544839,
+                8.259628262541217e-16,
+                0.0,
+                435.7188107112744,
+                -296.15895300432294,
+                -356.2999369425087,
+                1.0
+            ],
+            "assembly": "robot/6/10"
+        },
+        {
+            "component": "phs_6_body",
+            "matrix": [
+                -2.1722105000100687e-16,
+                -1.0,
+                -1.0452313859941939e-15,
+                0.0,
+                -0.7769503460580338,
+                -4.892678656112837e-16,
+                0.6295618792146666,
+                0.0,
+                -0.6295618792146666,
+                6.900705305472897e-16,
+                -0.7769503460580338,
+                0.0,
+                233.30851038174674,
+                -447.8658536585366,
+                -44.63685637643662,
+                1.0
+            ],
+            "assembly": "robot/6/11/0/0"
+        },
+        {
+            "component": "phs_6_ball",
+            "matrix": [
+                -2.1722105000100687e-16,
+                -1.0,
+                -1.0452313859941939e-15,
+                0.0,
+                -0.7769503460580338,
+                -4.892678656112837e-16,
+                0.6295618792146666,
+                0.0,
+                -0.6295618792146666,
+                6.900705305472897e-16,
+                -0.7769503460580338,
+                0.0,
+                210.00000000000574,
+                -443.36585365853654,
+                -25.7499999999966,
+                1.0
+            ],
+            "assembly": "robot/6/11/0/1"
+        },
+        {
+            "component": "tie_rod_167mm",
+            "matrix": [
+                -1.0861052500050342e-16,
+                -1.0,
+                -1.0222160540784176e-15,
+                0.0,
+                -0.7769503460580336,
+                -5.59163274984324e-16,
+                0.6295618792146664,
+                0.0,
+                -0.6295618792146664,
+                7.76329346865701e-16,
+                -0.7769503460580336,
+                0.0,
+                290.41436081701227,
+                -447.8658536585365,
+                -90.90965449871464,
+                1.0
+            ],
+            "assembly": "robot/6/11/1"
+        },
+        {
+            "component": "phs_6_body",
+            "matrix": [
+                1.4334736373960502e-16,
+                1.0,
+                8.83046535277662e-16,
+                0.0,
+                0.776950346058034,
+                4.445586523194125e-16,
+                -0.6295618792146667,
+                0.0,
+                -0.6295618792146666,
+                8.625881631841127e-16,
+                -0.776950346058034,
+                0.0,
+                347.5202112522777,
+                -447.8658536585364,
+                -137.1824526209926,
+                1.0
+            ],
+            "assembly": "robot/6/11/2/0"
+        },
+        {
+            "component": "phs_6_ball",
+            "matrix": [
+                1.4334736373960502e-16,
+                1.0,
+                8.83046535277662e-16,
+                0.0,
+                0.776950346058034,
+                4.445586523194125e-16,
+                -0.6295618792146667,
+                0.0,
+                -0.6295618792146666,
+                8.625881631841127e-16,
+                -0.776950346058034,
+                0.0,
+                370.82872163401873,
+                -452.3658536585365,
+                -156.06930899743259,
+                1.0
+            ],
+            "assembly": "robot/6/11/2/1"
+        },
+        {
+            "component": "lower_suspension_mount",
+            "matrix": [
+                0.0,
+                1.0,
+                -1.1102230246251568e-16,
+                0.0,
+                0.0,
+                1.1102230246251568e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                430.8304734474648,
+                -360.36585365853654,
+                -171.0693089974363,
+                1.0
+            ],
+            "assembly": "robot/6/12"
+        },
+        {
+            "component": "upper_suspension_bracket",
+            "matrix": [
+                0.0,
+                1.0,
+                -1.1102230246251568e-16,
+                0.0,
+                -6.982962677686267e-15,
+                -1.1102230246251568e-16,
+                -1.0,
+                0.0,
+                -1.0,
+                -7.752645944865431e-31,
+                6.982962677686267e-15,
+                0.0,
+                355.0,
+                -360.3658536585281,
+                -42.75000000000243,
+                1.0
+            ],
+            "assembly": "robot/6/13"
+        },
+        {
+            "component": "bolt",
+            "matrix": [
+                -0.6107234200254894,
+                -2.4130735612532394e-16,
+                0.7918439898315646,
+                0.0,
+                -0.7918439898315646,
+                1.8771683756719036e-17,
+                -0.6107234200254894,
+                0.0,
+                -1.896329516163134e-16,
+                -1.0,
+                2.1513507579125565e-16,
+                0.0,
+                402.82089982382,
+                -375.36585365853654,
+                -119.74410128924826,
+                1.0
+            ],
+            "assembly": "robot/6/14/0/0"
+        },
+        {
+            "component": "cap",
+            "matrix": [
+                0.7918439898315646,
+                1.168361567613047e-16,
+                0.6107234200254894,
+                0.0,
+                0.6107234200254894,
+                6.548267024091366e-17,
+                -0.7918439898315646,
+                0.0,
+                1.896329516163134e-16,
+                1.0,
+                -2.1513507579125565e-16,
+                0.0,
+                365.88333775963014,
+                -375.36585365853654,
+                -71.8520677426414,
+                1.0
+            ],
+            "assembly": "robot/6/14/0/1"
+        },
+        {
+            "component": "component8",
+            "matrix": [
+                2.970132051045478e-16,
+                1.0,
+                -2.4333849411033283e-16,
+                0.0,
+                -0.7918439898315648,
+                8.657560401573091e-17,
+                -0.6107234200254895,
+                0.0,
+                -0.6107234200254895,
+                -3.292196990675291e-16,
+                0.7918439898315648,
+                0.0,
+                343.87852341613893,
+                -375.35812382274054,
+                -43.32134595613173,
+                1.0
+            ],
+            "assembly": "robot/6/14/0/2/0"
+        },
+        {
+            "component": "component9",
+            "matrix": [
+                2.970132051045478e-16,
+                1.0,
+                -2.4333849411033283e-16,
+                0.0,
+                -0.7918439898315648,
+                8.657560401573091e-17,
+                -0.6107234200254895,
+                0.0,
+                -0.6107234200254895,
+                -3.292196990675291e-16,
+                0.7918439898315648,
+                0.0,
+                367.904867416706,
+                -375.36585365853654,
+                -74.47311690619719,
+                1.0
+            ],
+            "assembly": "robot/6/14/0/2/1"
+        },
+        {
+            "component": "nut",
+            "matrix": [
+                -0.7918439898315646,
+                -1.168361567613047e-16,
+                -0.6107234200254894,
+                0.0,
+                0.6107234200254894,
+                6.548267024091366e-17,
+                -0.7918439898315646,
+                0.0,
+                -1.896329516163134e-16,
+                -1.0,
+                2.1513507579125565e-16,
+                0.0,
+                388.95747818924144,
+                -375.36585365853654,
+                -101.76924272007167,
+                1.0
+            ],
+            "assembly": "robot/6/14/0/3"
+        },
+        {
+            "component": "main_body",
+            "matrix": [
+                -0.6107234200254894,
+                -2.4130735612532394e-16,
+                0.7918439898315646,
+                0.0,
+                -0.7918439898315646,
+                1.8771683756719036e-17,
+                -0.6107234200254894,
+                0.0,
+                -1.896329516163134e-16,
+                -1.0,
+                2.1513507579125565e-16,
+                0.0,
+                392.0110952893689,
+                -375.36585365853654,
+                -105.7284626692295,
+                1.0
+            ],
+            "assembly": "robot/6/14/0/4"
+        },
+        {
+            "component": "second_body",
+            "matrix": [
+                -0.6107234200254894,
+                -2.4130735612532394e-16,
+                0.7918439898315646,
+                0.0,
+                -0.7918439898315646,
+                1.8771683756719036e-17,
+                -0.6107234200254894,
+                0.0,
+                -1.896329516163134e-16,
+                -1.0,
+                2.1513507579125565e-16,
+                0.0,
+                355.0043096529243,
+                -375.36585365853654,
+                -57.74667610538589,
+                1.0
+            ],
+            "assembly": "robot/6/14/0/5"
+        },
+        {
+            "component": "adjust_nut",
+            "matrix": [
+                -0.7918439898315646,
+                -1.168361567613047e-16,
+                -0.6107234200254894,
+                0.0,
+                0.6107234200254894,
+                6.548267024091366e-17,
+                -0.7918439898315646,
+                0.0,
+                -1.896329516163134e-16,
+                -1.0,
+                2.1513507579125565e-16,
+                0.0,
+                405.95049359061386,
+                -375.36585365853654,
+                -123.80183009674438,
+                1.0
+            ],
+            "assembly": "robot/6/14/0/6"
+        },
+        {
+            "component": "supporting_link_lower_mount",
+            "matrix": [
+                0.0,
+                1.0,
+                -1.1102230246251568e-16,
+                0.0,
+                0.0,
+                1.1102230246251568e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                375.82872163401305,
+                -447.8643203547931,
+                -199.06930899743625,
+                1.0
+            ],
+            "assembly": "robot/6/15"
+        },
+        {
+            "component": "supporting_link_lower_mount",
+            "matrix": [
+                0.0,
+                1.0,
+                -1.1102230246251568e-16,
+                0.0,
+                0.0,
+                1.1102230246251568e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                375.8287216340129,
+                -302.86432035479294,
+                -199.0693089974363,
+                1.0
+            ],
+            "assembly": "robot/6/16"
+        },
+        {
+            "component": "support_link",
+            "matrix": [
+                0.0,
+                1.0,
+                -1.1102230246251568e-16,
+                0.0,
+                0.0,
+                1.1102230246251568e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                210.00000000000017,
+                -375.36585365853665,
+                -25.749999999999982,
+                1.0
+            ],
+            "assembly": "robot/6/17"
+        },
+        {
+            "component": "phs_6_body",
+            "matrix": [
+                -3.167687989052116e-16,
+                -1.0,
+                -9.116728455328982e-16,
+                0.0,
+                -0.7769503460580336,
+                -3.2784084193288273e-16,
+                0.6295618792146671,
+                0.0,
+                -0.6295618792146671,
+                7.35232460507012e-16,
+                -0.7769503460580336,
+                0.0,
+                233.30851038174674,
+                -302.86585365853676,
+                -44.636856376436754,
+                1.0
+            ],
+            "assembly": "robot/6/18/0/0"
+        },
+        {
+            "component": "phs_6_ball",
+            "matrix": [
+                -3.167687989052116e-16,
+                -1.0,
+                -9.116728455328982e-16,
+                0.0,
+                -0.7769503460580336,
+                -3.2784084193288273e-16,
+                0.6295618792146671,
+                0.0,
+                -0.6295618792146671,
+                7.35232460507012e-16,
+                -0.7769503460580336,
+                0.0,
+                210.00000000000577,
+                -298.3658536585367,
+                -25.749999999996717,
+                1.0
+            ],
+            "assembly": "robot/6/18/0/1"
+        },
+        {
+            "component": "tie_rod_167mm",
+            "matrix": [
+                -2.0815827390470813e-16,
+                -1.0,
+                -8.886575136171219e-16,
+                0.0,
+                -0.7769503460580334,
+                -3.97736251305923e-16,
+                0.629561879214667,
+                0.0,
+                -0.629561879214667,
+                8.214912768254233e-16,
+                -0.7769503460580334,
+                0.0,
+                290.41436081701227,
+                -302.8658536585367,
+                -90.90965449871481,
+                1.0
+            ],
+            "assembly": "robot/6/18/1"
+        },
+        {
+            "component": "phs_6_body",
+            "matrix": [
+                2.428951126438096e-16,
+                1.0,
+                7.494879948163662e-16,
+                0.0,
+                0.7769503460580338,
+                2.8313162864101145e-16,
+                -0.6295618792146672,
+                0.0,
+                -0.6295618792146671,
+                9.077500931438351e-16,
+                -0.7769503460580338,
+                0.0,
+                347.5202112522777,
+                -302.8658536585366,
+                -137.18245262099282,
+                1.0
+            ],
+            "assembly": "robot/6/18/2/0"
+        },
+        {
+            "component": "phs_6_ball",
+            "matrix": [
+                2.428951126438096e-16,
+                1.0,
+                7.494879948163662e-16,
+                0.0,
+                0.7769503460580338,
+                2.8313162864101145e-16,
+                -0.6295618792146672,
+                0.0,
+                -0.6295618792146671,
+                9.077500931438351e-16,
+                -0.7769503460580338,
+                0.0,
+                370.82872163401873,
+                -307.36585365853665,
+                -156.0693089974328,
+                1.0
+            ],
+            "assembly": "robot/6/18/2/1"
+        },
+        {
+            "component": "lower_suspension_mount",
+            "matrix": [
+                0.0,
+                1.0,
+                1.1102230246251568e-16,
+                0.0,
+                0.0,
+                -1.1102230246251568e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                430.8304734474647,
+                390.86585365853665,
+                -171.06930899743628,
+                1.0
+            ],
+            "assembly": "robot/7/0"
+        },
+        {
+            "component": "phs_6_body",
+            "matrix": [
+                -9.954774890420411e-17,
+                1.0,
+                -6.43597576776314e-16,
+                0.0,
+                -0.7769503460580336,
+                3.2784084193288273e-16,
+                0.6295618792146671,
+                0.0,
+                0.6295618792146671,
+                1.0802677257806579e-15,
+                0.7769503460580336,
+                0.0,
+                233.30851038174677,
+                303.3658536585369,
+                -44.636856376436725,
+                1.0
+            ],
+            "assembly": "robot/7/1/0/0"
+        },
+        {
+            "component": "phs_6_ball",
+            "matrix": [
+                -9.954774890420411e-17,
+                1.0,
+                -6.43597576776314e-16,
+                0.0,
+                -0.7769503460580336,
+                3.2784084193288273e-16,
+                0.6295618792146671,
+                0.0,
+                0.6295618792146671,
+                1.0802677257806579e-15,
+                0.7769503460580336,
+                0.0,
+                210.00000000000574,
+                298.8658536585368,
+                -25.74999999999673,
+                1.0
+            ],
+            "assembly": "robot/7/1/0/1"
+        },
+        {
+            "component": "tie_rod_167mm",
+            "matrix": [
+                -9.954774890420438e-17,
+                1.0,
+                -7.546198792388298e-16,
+                0.0,
+                -0.7769503460580334,
+                3.97736251305923e-16,
+                0.629561879214667,
+                0.0,
+                0.629561879214667,
+                9.940089094622463e-16,
+                0.7769503460580334,
+                0.0,
+                290.41436081701227,
+                303.36585365853676,
+                -90.90965449871479,
+                1.0
+            ],
+            "assembly": "robot/7/1/1"
+        },
+        {
+            "component": "phs_6_body",
+            "matrix": [
+                2.428951126438096e-16,
+                -1.0,
+                7.494879948163662e-16,
+                0.0,
+                0.7769503460580336,
+                -2.8313162864101175e-16,
+                -0.6295618792146674,
+                0.0,
+                0.6295618792146674,
+                9.077500931438353e-16,
+                0.7769503460580336,
+                0.0,
+                347.5202112522777,
+                303.3658536585367,
+                -137.18245262099282,
+                1.0
+            ],
+            "assembly": "robot/7/1/2/0"
+        },
+        {
+            "component": "phs_6_ball",
+            "matrix": [
+                2.428951126438096e-16,
+                -1.0,
+                7.494879948163662e-16,
+                0.0,
+                0.7769503460580336,
+                -2.8313162864101175e-16,
+                -0.6295618792146674,
+                0.0,
+                0.6295618792146674,
+                9.077500931438353e-16,
+                0.7769503460580336,
+                0.0,
+                370.8287216340187,
+                307.86585365853676,
+                -156.06930899743287,
+                1.0
+            ],
+            "assembly": "robot/7/1/2/1"
+        },
+        {
+            "component": "length_bar",
+            "matrix": [
+                0.0,
+                1.0,
+                1.1102230246251568e-16,
+                0.0,
+                0.0,
+                -1.1102230246251568e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                5.551115123125783e-14,
+                375.8658536585367,
+                -25.749999999999968,
+                1.0
+            ],
+            "assembly": "robot/7/2"
+        },
+        {
+            "component": "supporting_link_lower_mount",
+            "matrix": [
+                0.0,
+                1.0,
+                1.1102230246251568e-16,
+                0.0,
+                0.0,
+                -1.1102230246251568e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                375.828721634013,
+                448.3643203547932,
+                -199.06930899743625,
+                1.0
+            ],
+            "assembly": "robot/7/3"
+        },
+        {
+            "component": "bolt",
+            "matrix": [
+                -0.6107234200254894,
+                2.4130735612532394e-16,
+                0.7918439898315646,
+                0.0,
+                0.7918439898315646,
+                -2.5244399727932847e-16,
+                0.6107234200254894,
+                0.0,
+                2.5127555360155316e-17,
+                1.0,
+                3.8077284407813276e-16,
+                0.0,
+                402.81659017089584,
+                375.8658536585368,
+                -119.7474251838615,
+                1.0
+            ],
+            "assembly": "robot/7/4/0/0"
+        },
+        {
+            "component": "cap",
+            "matrix": [
+                -0.7918439898315646,
+                1.1683615676130477e-16,
+                -0.6107234200254894,
+                0.0,
+                0.6107234200254894,
+                -6.548267024091366e-17,
+                -0.7918439898315646,
+                0.0,
+                -2.5127555360155316e-17,
+                -1.0,
+                -3.8077284407813276e-16,
+                0.0,
+                365.87902810670585,
+                375.8658536585368,
+                -71.85539163725471,
+                1.0
+            ],
+            "assembly": "robot/7/4/0/1"
+        },
+        {
+            "component": "component8",
+            "matrix": [
+                -2.5127555360155313e-17,
+                -1.0,
+                -4.917951465406485e-16,
+                0.0,
+                0.7918439898315648,
+                -3.202479175383404e-16,
+                0.6107234200254895,
+                0.0,
+                -0.6107234200254895,
+                3.292196990675291e-16,
+                0.7918439898315648,
+                0.0,
+                343.87421376321464,
+                375.8581238227408,
+                -43.32466985074506,
+                1.0
+            ],
+            "assembly": "robot/7/4/0/2/0"
+        },
+        {
+            "component": "component9",
+            "matrix": [
+                -2.5127555360155313e-17,
+                -1.0,
+                -4.917951465406485e-16,
+                0.0,
+                0.7918439898315648,
+                -3.202479175383404e-16,
+                0.6107234200254895,
+                0.0,
+                -0.6107234200254895,
+                3.292196990675291e-16,
+                0.7918439898315648,
+                0.0,
+                367.90055776378165,
+                375.8658536585368,
+                -74.47644080081054,
+                1.0
+            ],
+            "assembly": "robot/7/4/0/2/1"
+        },
+        {
+            "component": "nut",
+            "matrix": [
+                0.7918439898315646,
+                -1.1683615676130477e-16,
+                0.6107234200254894,
+                0.0,
+                0.6107234200254894,
+                -6.548267024091366e-17,
+                -0.7918439898315646,
+                0.0,
+                2.5127555360155316e-17,
+                1.0,
+                3.8077284407813276e-16,
+                0.0,
+                388.95316853631715,
+                375.8658536585368,
+                -101.77256661468498,
+                1.0
+            ],
+            "assembly": "robot/7/4/0/3"
+        },
+        {
+            "component": "main_body",
+            "matrix": [
+                -0.6107234200254894,
+                2.4130735612532394e-16,
+                0.7918439898315646,
+                0.0,
+                0.7918439898315646,
+                -2.5244399727932847e-16,
+                0.6107234200254894,
+                0.0,
+                2.5127555360155316e-17,
+                1.0,
+                3.8077284407813276e-16,
+                0.0,
+                392.0067856364446,
+                375.8658536585368,
+                -105.7317865638428,
+                1.0
+            ],
+            "assembly": "robot/7/4/0/4"
+        },
+        {
+            "component": "second_body",
+            "matrix": [
+                -0.6107234200254894,
+                2.4130735612532394e-16,
+                0.7918439898315646,
+                0.0,
+                0.7918439898315646,
+                -2.5244399727932847e-16,
+                0.6107234200254894,
+                0.0,
+                2.5127555360155316e-17,
+                1.0,
+                3.8077284407813276e-16,
+                0.0,
+                355.0000000000001,
+                375.8658536585368,
+                -57.74999999999912,
+                1.0
+            ],
+            "assembly": "robot/7/4/0/5"
+        },
+        {
+            "component": "adjust_nut",
+            "matrix": [
+                0.7918439898315646,
+                -1.1683615676130477e-16,
+                0.6107234200254894,
+                0.0,
+                0.6107234200254894,
+                -6.548267024091366e-17,
+                -0.7918439898315646,
+                0.0,
+                2.5127555360155316e-17,
+                1.0,
+                3.8077284407813276e-16,
+                0.0,
+                405.94618393768957,
+                375.8658536585368,
+                -123.80515399135764,
+                1.0
+            ],
+            "assembly": "robot/7/4/0/6"
+        },
+        {
+            "component": "support_link",
+            "matrix": [
+                0.0,
+                1.0,
+                1.1102230246251568e-16,
+                0.0,
+                0.0,
+                -1.1102230246251568e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                210.0000000000001,
+                375.86585365853676,
+                -25.749999999999975,
+                1.0
+            ],
+            "assembly": "robot/7/5"
+        },
+        {
+            "component": "upper_suspension_bracket",
+            "matrix": [
+                0.0,
+                1.0,
+                1.1102230246251568e-16,
+                0.0,
+                -6.982962677686267e-15,
+                1.1102230246251568e-16,
+                -1.0,
+                0.0,
+                -1.0,
+                7.752645944865431e-31,
+                6.982962677686267e-15,
+                0.0,
+                354.99999999999994,
+                390.8658536585283,
+                -42.750000000002416,
+                1.0
+            ],
+            "assembly": "robot/7/6"
+        },
+        {
+            "component": "bearing_6205",
+            "matrix": [
+                -0.924880080605624,
+                -1.5898186175646295e-15,
+                0.3802589071921055,
+                0.0,
+                0.3802589071921055,
+                -2.0153781588053904e-15,
+                0.924880080605624,
+                0.0,
+                -7.821178054939973e-16,
+                1.0,
+                2.500632751549349e-15,
+                0.0,
+                435.645014613222,
+                322.03016257378965,
+                -439.30003846062954,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "wheel_shaft",
+            "matrix": [
+                0.0,
+                1.0,
+                2.2204460492503136e-16,
+                0.0,
+                0.0,
+                -2.2204460492503136e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.64501461325744,
+                376.11432035479305,
+                -439.3000384606365,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "bevel_pinion",
+            "matrix": [
+                -5.0606578574234664e-17,
+                2.8618572814988496e-16,
+                -1.0,
+                0.0,
+                -0.9998902310624613,
+                -0.014816403944882053,
+                4.636078019234321e-17,
+                0.0,
+                -0.014816403944882053,
+                0.9998902310624613,
+                2.819692675164655e-16,
+                0.0,
+                435.64501461326785,
+                296.8643203547929,
+                -371.02971648858926,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "bevel_gear",
+            "matrix": [
+                -2.1844198116762112e-16,
+                -1.0,
+                -1.4740848786811966e-16,
+                0.0,
+                -0.005139653312851585,
+                -1.462838248291135e-16,
+                0.9999867918946849,
+                0.0,
+                -0.9999867918946849,
+                2.1919672448594243e-16,
+                -0.005139653312851585,
+                0.0,
+                435.64501461326785,
+                324.0996992845362,
+                -439.30003846063056,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "wheel_cover_skeleton_p4",
+            "matrix": [
+                -3.989863994746656e-17,
+                1.0,
+                3.71664504728031e-16,
+                0.0,
+                2.3618972892202045e-33,
+                3.71664504728031e-16,
+                -1.0,
+                0.0,
+                -1.0,
+                -3.989863994746656e-17,
+                -1.7190805544617396e-32,
+                0.0,
+                435.82894014372124,
+                375.86432035479305,
+                -189.06822709589156,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "upper_connector_wheel_cover",
+            "matrix": [
+                0.0,
+                1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.57915865342966,
+                490.8643203547931,
+                -188.81714519434678,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "wheel_cover_skeleton_p1",
+            "matrix": [
+                1.0,
+                1.0408340855860872e-17,
+                -2.662800535624399e-16,
+                0.0,
+                2.662800535624399e-16,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -2.0816681711721685e-17,
+                -1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                435.8296177026368,
+                490.61323845324836,
+                -313.85200034474565,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "lower_connector_wheel_cover_p1",
+            "matrix": [
+                0.0,
+                -1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                436.14632940729257,
+                490.8643203547931,
+                -439.30003846063653,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "upper_connector_wheel_cover_m",
+            "matrix": [
+                0.0,
+                1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                436.07872163401294,
+                490.8643203547931,
+                -188.817125794353,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "upper_connector_wheel_cover",
+            "matrix": [
+                0.0,
+                -1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.57740683997787,
+                260.86432035479305,
+                -188.81712579435305,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "wheel_cover_skeleton_p3",
+            "matrix": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                0.0,
+                -1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                436.0787216340129,
+                490.61323845324836,
+                -314.06865909809636,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "wheel_cover_skeleton_p1",
+            "matrix": [
+                -1.0,
+                1.5959455978986628e-16,
+                -6.418476861114181e-17,
+                0.0,
+                -6.418476861114189e-17,
+                -4.163336342344338e-16,
+                1.0,
+                0.0,
+                1.3183898417423734e-16,
+                1.0,
+                4.163336342344338e-16,
+                0.0,
+                435.82826258480566,
+                261.11540225633775,
+                -313.8520197447395,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "wheel_cover_skeleton_p3",
+            "matrix": [
+                -1.0,
+                -1.7989724936055783e-16,
+                2.2204460492503118e-16,
+                0.0,
+                2.2204460492503128e-16,
+                -5.551115123125783e-16,
+                1.0,
+                0.0,
+                -1.7989724936055776e-16,
+                1.0,
+                5.551115123125783e-16,
+                0.0,
+                435.5774068399778,
+                261.1154022563378,
+                -314.0686590980965,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "wheel_cover_skeleton_p4",
+            "matrix": [
+                0.0,
+                1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.82894014372124,
+                375.86432035479305,
+                -189.06822709589156,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "wheel_cover_skeleton_p5",
+            "matrix": [
+                0.0,
+                1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.82894014372124,
+                375.86432035479305,
+                -189.06822709589156,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "upper_connector_wheel_cover_m",
+            "matrix": [
+                0.0,
+                -1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.5791586534296,
+                260.86432035479305,
+                -188.81714519434686,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "wheel_cover_skeleton_p1",
+            "matrix": [
+                -0.9999999999999999,
+                -3.4694469519535838e-18,
+                -2.723515857283587e-16,
+                0.0,
+                -2.723515857283587e-16,
+                -2.775557561562892e-16,
+                0.9999999999999999,
+                0.0,
+                -3.122502256758253e-17,
+                1.0,
+                2.7755575615628923e-16,
+                0.0,
+                435.8282625848057,
+                490.61321905325457,
+                -313.85201974473944,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "wheel_cover_skeleton_p1",
+            "matrix": [
+                1.0,
+                1.942890293094024e-16,
+                -4.969982758673551e-16,
+                0.0,
+                4.969982758673551e-16,
+                -3.8857805861880484e-16,
+                1.0,
+                0.0,
+                1.9428902930940232e-16,
+                -1.0,
+                -3.8857805861880494e-16,
+                0.0,
+                435.3283029086018,
+                261.1154216563316,
+                -313.85200034474576,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "lower_connector_wheel_cover_p1",
+            "matrix": [
+                0.0,
+                1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.5115508801499,
+                260.86432035479305,
+                -439.30005786063043,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "lower_connector_wheel_cover_p2",
+            "matrix": [
+                0.0,
+                1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.6450146132575,
+                260.86432035479305,
+                -439.3000384606364,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "lower_connector_wheel_cover_p2",
+            "matrix": [
+                0.0,
+                -1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                435.51155088014997,
+                490.86432035479316,
+                -439.3000578606303,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "wheel_cover_to_motor_mount",
+            "matrix": [
+                0.0,
+                1.0,
+                2.2204460492503136e-16,
+                0.0,
+                0.0,
+                -2.2204460492503136e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                437.35272681146955,
+                260.86432035479305,
+                -301.148801208347,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "wheel_cover_to_motor_mount_m2",
+            "matrix": [
+                0.0,
+                1.0,
+                2.2204460492503136e-16,
+                0.0,
+                0.0,
+                -2.2204460492503136e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                433.80384139793694,
+                260.8643203547931,
+                -301.148801208347,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "motor_mount",
+            "matrix": [
+                1.0,
+                7.500206615231574e-16,
+                -1.6865336576291933e-15,
+                0.0,
+                -7.500206615231569e-16,
+                1.0,
+                2.9122520789506975e-16,
+                0.0,
+                1.8530671113229668e-15,
+                -2.9122520789506837e-16,
+                1.0,
+                0.0,
+                435.64501461325756,
+                265.86432035479595,
+                -313.2999369425072,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "rim_outer_part",
+            "matrix": [
+                0.7107317253562618,
+                -1.1503428713170474e-16,
+                -0.7034631579351623,
+                0.0,
+                -2.6264855396114503e-16,
+                -1.0,
+                -1.0183670883020753e-16,
+                0.0,
+                -0.7034631579351623,
+                1.7823508838590523e-16,
+                -0.7107317253562618,
+                0.0,
+                435.6450146132566,
+                388.59969928453916,
+                -439.30003846063715,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "tire",
+            "matrix": [
+                0.5737934694784125,
+                -2.001200436608159e-16,
+                0.8190000332014196,
+                0.0,
+                3.4455631819138816e-16,
+                1.0,
+                9.792074675233192e-17,
+                0.0,
+                -0.8190000332014196,
+                2.1272346581472233e-16,
+                0.5737934694784124,
+                0.0,
+                435.64501461325654,
+                393.5996992845391,
+                -439.30003846063715,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "rim_inner_part",
+            "matrix": [
+                0.7034631579352255,
+                -1.692311948342118e-16,
+                0.7107317253561993,
+                0.0,
+                -2.484134152189592e-16,
+                -1.0,
+                -1.0325778244418418e-16,
+                0.0,
+                0.7107317253561993,
+                -1.0391724948062268e-16,
+                -0.7034631579352255,
+                0.0,
+                435.6450146132566,
+                409.0996992845391,
+                -439.30003846063715,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "rim_outer_part",
+            "matrix": [
+                0.7107317253562615,
+                -1.1503428713172683e-16,
+                -0.7034631579351627,
+                0.0,
+                2.626485539611892e-16,
+                1.0,
+                1.0183670883021857e-16,
+                0.0,
+                0.7034631579351627,
+                -1.782350883859454e-16,
+                0.7107317253562615,
+                0.0,
+                435.6450146132566,
+                393.59969928453916,
+                -439.3000384606371,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "wheel_hub",
+            "matrix": [
+                0.7034631579352452,
+                -1.3107057813333614e-16,
+                0.7107317253561801,
+                0.0,
+                -1.801296915616988e-16,
+                -1.0000000000000002,
+                -6.128861726636571e-18,
+                0.0,
+                0.7107317253561801,
+                -1.2371245804675448e-16,
+                -0.7034631579352452,
+                0.0,
+                435.64501461325744,
+                409.0996992845392,
+                -439.3000384606365,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "hex_coupler",
+            "matrix": [
+                -0.8585221391235426,
+                -0.5127764977402304,
+                5.879947245112199e-17,
+                0.0,
+                -1.3823996530988131e-16,
+                1.1678108989585133e-16,
+                -0.9999999999999999,
+                0.0,
+                0.5127764977402304,
+                -0.8585221391235426,
+                -1.711453563658969e-16,
+                0.0,
+                435.5338044848838,
+                297.0505152325314,
+                -356.2999369425072,
+                1.0
+            ],
+            "assembly": "robot/7/7"
+        },
+        {
+            "component": "supporting_link_lower_mount",
+            "matrix": [
+                0.0,
+                1.0,
+                1.1102230246251568e-16,
+                0.0,
+                0.0,
+                -1.1102230246251568e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                375.8287216340128,
+                303.36432035479305,
+                -199.0693089974363,
+                1.0
+            ],
+            "assembly": "robot/7/8"
+        },
+        {
+            "component": "phs_6_body",
+            "matrix": [
+                4.201445165904541e-31,
+                1.0,
+                -7.771561172376097e-16,
+                0.0,
+                -0.7769503460580338,
+                4.892678656112837e-16,
+                0.6295618792146666,
+                0.0,
+                0.6295618792146666,
+                1.0351057958209353e-15,
+                0.7769503460580338,
+                0.0,
+                233.30851038174674,
+                448.3658536585367,
+                -44.636856376436576,
+                1.0
+            ],
+            "assembly": "robot/7/9/0/0"
+        },
+        {
+            "component": "phs_6_ball",
+            "matrix": [
+                4.201445165904541e-31,
+                1.0,
+                -7.771561172376097e-16,
+                0.0,
+                -0.7769503460580338,
+                4.892678656112837e-16,
+                0.6295618792146666,
+                0.0,
+                0.6295618792146666,
+                1.0351057958209353e-15,
+                0.7769503460580338,
+                0.0,
+                210.0000000000057,
+                443.86585365853665,
+                -25.7499999999966,
+                1.0
+            ],
+            "assembly": "robot/7/9/0/1"
+        },
+        {
+            "component": "tie_rod_167mm",
+            "matrix": [
+                2.1335263788983993e-31,
+                1.0,
+                -8.881784197001254e-16,
+                0.0,
+                -0.7769503460580336,
+                5.59163274984324e-16,
+                0.6295618792146664,
+                0.0,
+                0.6295618792146664,
+                9.488469795025238e-16,
+                0.7769503460580336,
+                0.0,
+                290.41436081701227,
+                448.3658536585366,
+                -90.90965449871459,
+                1.0
+            ],
+            "assembly": "robot/7/9/1"
+        },
+        {
+            "component": "phs_6_body",
+            "matrix": [
+                1.43347363739605e-16,
+                -1.0,
+                8.830465352776621e-16,
+                0.0,
+                0.7769503460580338,
+                -4.445586523194127e-16,
+                -0.6295618792146669,
+                0.0,
+                0.6295618792146669,
+                8.625881631841128e-16,
+                0.7769503460580338,
+                0.0,
+                347.5202112522777,
+                448.3658536585365,
+                -137.1824526209926,
+                1.0
+            ],
+            "assembly": "robot/7/9/2/0"
+        },
+        {
+            "component": "phs_6_ball",
+            "matrix": [
+                1.43347363739605e-16,
+                -1.0,
+                8.830465352776621e-16,
+                0.0,
+                0.7769503460580338,
+                -4.445586523194127e-16,
+                -0.6295618792146669,
+                0.0,
+                0.6295618792146669,
+                8.625881631841128e-16,
+                0.7769503460580338,
+                0.0,
+                370.8287216340187,
+                452.86585365853654,
+                -156.0693089974326,
+                1.0
+            ],
+            "assembly": "robot/7/9/2/1"
+        },
+        {
+            "component": "wheel_shaft",
+            "matrix": [
+                0.0,
+                1.0,
+                2.2204460492503136e-16,
+                0.0,
+                0.0,
+                -2.2204460492503136e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.64909359350753,
+                376.11432035479305,
+                -439.30003846063624,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "bearing_6205",
+            "matrix": [
+                -0.9328470700583589,
+                -9.998320939827898e-16,
+                -0.36027259663140515,
+                0.0,
+                -0.36027259663140515,
+                -2.140753764928071e-15,
+                0.9328470700583589,
+                0.0,
+                -1.6293207758379548e-15,
+                1.0,
+                1.6656043505332902e-15,
+                0.0,
+                -435.6490935934737,
+                322.03016257379534,
+                -439.30003846062766,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "wheel_cover_skeleton_p5",
+            "matrix": [
+                0.0,
+                1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.46516806304373,
+                375.86432035479305,
+                -189.06822709589133,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "upper_connector_wheel_cover",
+            "matrix": [
+                0.0,
+                1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.7149495533353,
+                490.8643203547931,
+                -188.81714519434655,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "upper_connector_wheel_cover",
+            "matrix": [
+                0.0,
+                -1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.7167013667871,
+                260.86432035479305,
+                -188.81712579435282,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "wheel_cover_skeleton_p3",
+            "matrix": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                0.0,
+                -1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                -435.2153865727521,
+                490.61323845324836,
+                -314.06865909809613,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "wheel_cover_skeleton_p1",
+            "matrix": [
+                1.0,
+                1.0408340855860872e-17,
+                -2.662800535624399e-16,
+                0.0,
+                2.662800535624399e-16,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -2.0816681711721685e-17,
+                -1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                -435.46449050412815,
+                490.61323845324836,
+                -313.8520003447454,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "wheel_cover_skeleton_p4",
+            "matrix": [
+                0.0,
+                1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.46516806304373,
+                375.86432035479305,
+                -189.06822709589133,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "wheel_cover_skeleton_p4",
+            "matrix": [
+                -3.989863994746656e-17,
+                1.0,
+                3.71664504728031e-16,
+                0.0,
+                2.3618972892202045e-33,
+                3.71664504728031e-16,
+                -1.0,
+                0.0,
+                -1.0,
+                -3.989863994746656e-17,
+                -1.7190805544617396e-32,
+                0.0,
+                -435.46516806304373,
+                375.86432035479305,
+                -189.06822709589133,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "upper_connector_wheel_cover_m",
+            "matrix": [
+                0.0,
+                1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.21538657275204,
+                490.8643203547931,
+                -188.81712579435276,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "upper_connector_wheel_cover_m",
+            "matrix": [
+                0.0,
+                -1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.7149495533354,
+                260.86432035479305,
+                -188.81714519434664,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "wheel_cover_skeleton_p3",
+            "matrix": [
+                -1.0,
+                -1.7989724936055783e-16,
+                2.2204460492503118e-16,
+                0.0,
+                2.2204460492503128e-16,
+                -5.551115123125783e-16,
+                1.0,
+                0.0,
+                -1.7989724936055776e-16,
+                1.0,
+                5.551115123125783e-16,
+                0.0,
+                -435.71670136678716,
+                261.1154022563378,
+                -314.06865909809625,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "wheel_cover_skeleton_p1",
+            "matrix": [
+                -0.9999999999999999,
+                -3.4694469519535838e-18,
+                -2.723515857283587e-16,
+                0.0,
+                -2.723515857283587e-16,
+                -2.775557561562892e-16,
+                0.9999999999999999,
+                0.0,
+                -3.122502256758253e-17,
+                1.0,
+                2.7755575615628923e-16,
+                0.0,
+                -435.46584562195926,
+                490.61321905325457,
+                -313.8520197447392,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "lower_connector_wheel_cover_p1",
+            "matrix": [
+                0.0,
+                -1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.1477787994724,
+                490.8643203547931,
+                -439.3000384606363,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "wheel_cover_skeleton_p1",
+            "matrix": [
+                -1.0,
+                1.5959455978986628e-16,
+                -6.418476861114181e-17,
+                0.0,
+                -6.418476861114189e-17,
+                -4.163336342344338e-16,
+                1.0,
+                0.0,
+                1.3183898417423734e-16,
+                1.0,
+                4.163336342344338e-16,
+                0.0,
+                -435.4658456219593,
+                261.11540225633775,
+                -313.85201974473927,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "wheel_cover_skeleton_p1",
+            "matrix": [
+                1.0,
+                1.942890293094024e-16,
+                -4.969982758673551e-16,
+                0.0,
+                4.969982758673551e-16,
+                -3.8857805861880484e-16,
+                1.0,
+                0.0,
+                1.9428902930940232e-16,
+                -1.0,
+                -3.8857805861880494e-16,
+                0.0,
+                -435.96580529816316,
+                261.1154216563316,
+                -313.85200034474553,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "lower_connector_wheel_cover_p1",
+            "matrix": [
+                0.0,
+                1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.78255732661506,
+                260.86432035479305,
+                -439.3000578606302,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "lower_connector_wheel_cover_p2",
+            "matrix": [
+                0.0,
+                -1.0,
+                -3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.782557326615,
+                490.86432035479316,
+                -439.3000578606301,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "lower_connector_wheel_cover_p2",
+            "matrix": [
+                0.0,
+                1.0,
+                3.3306690738754706e-16,
+                0.0,
+                0.0,
+                -3.3306690738754706e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                -435.6490935935075,
+                260.86432035479305,
+                -439.3000384606362,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "wheel_cover_to_motor_mount_m2",
+            "matrix": [
+                0.0,
+                1.0,
+                2.2204460492503136e-16,
+                0.0,
+                0.0,
+                -2.2204460492503136e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                -437.49026680882804,
+                260.8643203547931,
+                -301.14880120834675,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "wheel_cover_to_motor_mount",
+            "matrix": [
+                0.0,
+                1.0,
+                2.2204460492503136e-16,
+                0.0,
+                0.0,
+                -2.2204460492503136e-16,
+                1.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                -433.9413813952955,
+                260.86432035479305,
+                -301.14880120834675,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "bevel_gear",
+            "matrix": [
+                -2.1844198116760332e-16,
+                -1.0,
+                -1.4740848786812405e-16,
+                0.0,
+                -0.6916535002710316,
+                4.462340393368758e-17,
+                0.7222294895411225,
+                0.0,
+                -0.7222294895411225,
+                2.597208371566778e-16,
+                -0.6916535002710316,
+                0.0,
+                -435.649093593512,
+                324.0996992845303,
+                -439.30003846065995,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "bevel_pinion",
+            "matrix": [
+                -1.638722205125313e-15,
+                -3.027770615162152e-15,
+                -1.0,
+                0.0,
+                0.6593317126453037,
+                -0.7518521747658982,
+                1.1959744036467842e-15,
+                0.0,
+                -0.7518521747658982,
+                -0.6593317126453037,
+                3.228382038952621e-15,
+                0.0,
+                -435.6490935935248,
+                296.86432035479885,
+                -371.02971648859506,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "rim_outer_part",
+            "matrix": [
+                0.9997662499004869,
+                2.819542880059104e-15,
+                -0.02162048935424704,
+                0.0,
+                2.8048944540717108e-15,
+                -1.0,
+                -7.078503217194555e-16,
+                0.0,
+                -0.02162048935424704,
+                4.250489689757359e-16,
+                -0.9997662499004869,
+                0.0,
+                -435.6490935934833,
+                388.5996992845304,
+                -439.30003846062885,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "tire",
+            "matrix": [
+                -0.1469717761366247,
+                -9.373695580123432e-16,
+                0.9891406861610971,
+                0.0,
+                -2.7427539450771805e-15,
+                1.0,
+                7.61355216281478e-16,
+                0.0,
+                -0.9891406861610971,
+                -2.6384382965968515e-15,
+                -0.14697177613662474,
+                0.0,
+                -435.64909359348337,
+                393.59969928453035,
+                -439.3000384606289,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "rim_inner_part",
+            "matrix": [
+                0.021620489354335894,
+                -4.1604507542378167e-16,
+                0.999766249900485,
+                0.0,
+                2.8162035616988006e-15,
+                -1.0,
+                -6.990888886229523e-16,
+                0.0,
+                0.999766249900485,
+                2.8306599177102067e-15,
+                -0.021620489354335894,
+                0.0,
+                -435.64909359348337,
+                409.0996992845304,
+                -439.30003846062885,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "rim_outer_part",
+            "matrix": [
+                0.9997662499004869,
+                2.8195428800590805e-15,
+                -0.021620489354247485,
+                0.0,
+                -2.804894454071687e-15,
+                1.0,
+                7.078503217194951e-16,
+                0.0,
+                0.021620489354247485,
+                -4.2504896897577476e-16,
+                0.9997662499004869,
+                0.0,
+                -435.64909359348337,
+                393.5996992845304,
+                -439.30003846062885,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "wheel_hub",
+            "matrix": [
+                0.021620489354362917,
+                -6.942663243822923e-16,
+                0.9997662499004846,
+                0.0,
+                1.1091029823773673e-15,
+                -1.0000000000000002,
+                -7.184136028568356e-16,
+                0.0,
+                0.9997662499004846,
+                1.1243761830974592e-15,
+                -0.021620489354362917,
+                0.0,
+                -435.64909359348377,
+                409.09969928453046,
+                -439.30003846062823,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "motor_mount",
+            "matrix": [
+                1.0,
+                7.500206615231574e-16,
+                -1.6865336576291933e-15,
+                0.0,
+                -7.500206615231569e-16,
+                1.0,
+                2.9122520789506975e-16,
+                0.0,
+                1.8530671113229668e-15,
+                -2.9122520789506837e-16,
+                1.0,
+                0.0,
+                -435.6490935935074,
+                265.86432035479595,
+                -313.299936942507,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "hex_coupler",
+            "matrix": [
+                0.9469241000544839,
+                -0.3214572269151924,
+                -1.5300895822857705e-15,
+                0.0,
+                -1.1833669810460095e-15,
+                1.273982459982551e-15,
+                -0.9999999999999997,
+                0.0,
+                0.3214572269151924,
+                0.9469241000544839,
+                8.259628262541217e-16,
+                0.0,
+                -435.7188107112743,
+                296.65895300432305,
+                -356.2999369425086,
+                1.0
+            ],
+            "assembly": "robot/7/10"
+        },
+        {
+            "component": "phs_6_body",
+            "matrix": [
+                2.1722105000100687e-16,
+                1.0,
+                -1.0452313859941939e-15,
+                0.0,
+                0.7769503460580338,
+                4.892678656112837e-16,
+                0.6295618792146666,
+                0.0,
+                0.6295618792146666,
+                -6.900705305472897e-16,
+                -0.7769503460580338,
+                0.0,
+                -233.30851038174657,
+                448.3658536585367,
+                -44.63685637643662,
+                1.0
+            ],
+            "assembly": "robot/7/11/0/0"
+        },
+        {
+            "component": "phs_6_ball",
+            "matrix": [
+                2.1722105000100687e-16,
+                1.0,
+                -1.0452313859941939e-15,
+                0.0,
+                0.7769503460580338,
+                4.892678656112837e-16,
+                0.6295618792146666,
+                0.0,
+                0.6295618792146666,
+                -6.900705305472897e-16,
+                -0.7769503460580338,
+                0.0,
+                -210.00000000000557,
+                443.86585365853665,
+                -25.7499999999966,
+                1.0
+            ],
+            "assembly": "robot/7/11/0/1"
+        },
+        {
+            "component": "tie_rod_167mm",
+            "matrix": [
+                1.0861052500050342e-16,
+                1.0,
+                -1.0222160540784176e-15,
+                0.0,
+                0.7769503460580336,
+                5.59163274984324e-16,
+                0.6295618792146664,
+                0.0,
+                0.6295618792146664,
+                -7.76329346865701e-16,
+                -0.7769503460580336,
+                0.0,
+                -290.4143608170121,
+                448.3658536585366,
+                -90.90965449871464,
+                1.0
+            ],
+            "assembly": "robot/7/11/1"
+        },
+        {
+            "component": "phs_6_body",
+            "matrix": [
+                -1.4334736373960502e-16,
+                -1.0,
+                8.83046535277662e-16,
+                0.0,
+                -0.776950346058034,
+                -4.445586523194125e-16,
+                -0.6295618792146667,
+                0.0,
+                0.6295618792146666,
+                -8.625881631841127e-16,
+                -0.776950346058034,
+                0.0,
+                -347.52021125227753,
+                448.36585365853654,
+                -137.1824526209926,
+                1.0
+            ],
+            "assembly": "robot/7/11/2/0"
+        },
+        {
+            "component": "phs_6_ball",
+            "matrix": [
+                -1.4334736373960502e-16,
+                -1.0,
+                8.83046535277662e-16,
+                0.0,
+                -0.776950346058034,
+                -4.445586523194125e-16,
+                -0.6295618792146667,
+                0.0,
+                0.6295618792146666,
+                -8.625881631841127e-16,
+                -0.776950346058034,
+                0.0,
+                -370.82872163401856,
+                452.8658536585366,
+                -156.06930899743259,
+                1.0
+            ],
+            "assembly": "robot/7/11/2/1"
+        },
+        {
+            "component": "lower_suspension_mount",
+            "matrix": [
+                0.0,
+                -1.0,
+                -1.1102230246251568e-16,
+                0.0,
+                0.0,
+                -1.1102230246251568e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -430.8304734474646,
+                360.86585365853665,
+                -171.0693089974363,
+                1.0
+            ],
+            "assembly": "robot/7/12"
+        },
+        {
+            "component": "upper_suspension_bracket",
+            "matrix": [
+                0.0,
+                -1.0,
+                -1.1102230246251568e-16,
+                0.0,
+                6.982962677686267e-15,
+                1.1102230246251568e-16,
+                -1.0,
+                0.0,
+                1.0,
+                7.752645944865431e-31,
+                6.982962677686267e-15,
+                0.0,
+                -354.99999999999983,
+                360.86585365852824,
+                -42.750000000002416,
+                1.0
+            ],
+            "assembly": "robot/7/13"
+        },
+        {
+            "component": "bolt",
+            "matrix": [
+                0.6107234200254894,
+                2.4130735612532394e-16,
+                0.7918439898315646,
+                0.0,
+                0.7918439898315646,
+                -1.8771683756719036e-17,
+                -0.6107234200254894,
+                0.0,
+                1.896329516163134e-16,
+                1.0,
+                2.1513507579125565e-16,
+                0.0,
+                -402.82089982381984,
+                375.86585365853665,
+                -119.74410128924826,
+                1.0
+            ],
+            "assembly": "robot/7/14/0/0"
+        },
+        {
+            "component": "cap",
+            "matrix": [
+                -0.7918439898315646,
+                -1.168361567613047e-16,
+                0.6107234200254894,
+                0.0,
+                -0.6107234200254894,
+                -6.548267024091366e-17,
+                -0.7918439898315646,
+                0.0,
+                -1.896329516163134e-16,
+                -1.0,
+                -2.1513507579125565e-16,
+                0.0,
+                -365.88333775962997,
+                375.86585365853665,
+                -71.8520677426414,
+                1.0
+            ],
+            "assembly": "robot/7/14/0/1"
+        },
+        {
+            "component": "component8",
+            "matrix": [
+                -2.970132051045478e-16,
+                -1.0,
+                -2.4333849411033283e-16,
+                0.0,
+                0.7918439898315648,
+                -8.657560401573091e-17,
+                -0.6107234200254895,
+                0.0,
+                0.6107234200254895,
+                3.292196990675291e-16,
+                0.7918439898315648,
+                0.0,
+                -343.8785234161388,
+                375.85812382274065,
+                -43.32134595613173,
+                1.0
+            ],
+            "assembly": "robot/7/14/0/2/0"
+        },
+        {
+            "component": "component9",
+            "matrix": [
+                -2.970132051045478e-16,
+                -1.0,
+                -2.4333849411033283e-16,
+                0.0,
+                0.7918439898315648,
+                -8.657560401573091e-17,
+                -0.6107234200254895,
+                0.0,
+                0.6107234200254895,
+                3.292196990675291e-16,
+                0.7918439898315648,
+                0.0,
+                -367.9048674167058,
+                375.86585365853665,
+                -74.47311690619719,
+                1.0
+            ],
+            "assembly": "robot/7/14/0/2/1"
+        },
+        {
+            "component": "nut",
+            "matrix": [
+                0.7918439898315646,
+                1.168361567613047e-16,
+                -0.6107234200254894,
+                0.0,
+                -0.6107234200254894,
+                -6.548267024091366e-17,
+                -0.7918439898315646,
+                0.0,
+                1.896329516163134e-16,
+                1.0,
+                2.1513507579125565e-16,
+                0.0,
+                -388.9574781892413,
+                375.86585365853665,
+                -101.76924272007167,
+                1.0
+            ],
+            "assembly": "robot/7/14/0/3"
+        },
+        {
+            "component": "main_body",
+            "matrix": [
+                0.6107234200254894,
+                2.4130735612532394e-16,
+                0.7918439898315646,
+                0.0,
+                0.7918439898315646,
+                -1.8771683756719036e-17,
+                -0.6107234200254894,
+                0.0,
+                1.896329516163134e-16,
+                1.0,
+                2.1513507579125565e-16,
+                0.0,
+                -392.0110952893687,
+                375.86585365853665,
+                -105.7284626692295,
+                1.0
+            ],
+            "assembly": "robot/7/14/0/4"
+        },
+        {
+            "component": "second_body",
+            "matrix": [
+                0.6107234200254894,
+                2.4130735612532394e-16,
+                0.7918439898315646,
+                0.0,
+                0.7918439898315646,
+                -1.8771683756719036e-17,
+                -0.6107234200254894,
+                0.0,
+                1.896329516163134e-16,
+                1.0,
+                2.1513507579125565e-16,
+                0.0,
+                -355.0043096529241,
+                375.86585365853665,
+                -57.74667610538589,
+                1.0
+            ],
+            "assembly": "robot/7/14/0/5"
+        },
+        {
+            "component": "adjust_nut",
+            "matrix": [
+                0.7918439898315646,
+                1.168361567613047e-16,
+                -0.6107234200254894,
+                0.0,
+                -0.6107234200254894,
+                -6.548267024091366e-17,
+                -0.7918439898315646,
+                0.0,
+                1.896329516163134e-16,
+                1.0,
+                2.1513507579125565e-16,
+                0.0,
+                -405.9504935906137,
+                375.86585365853665,
+                -123.80183009674438,
+                1.0
+            ],
+            "assembly": "robot/7/14/0/6"
+        },
+        {
+            "component": "supporting_link_lower_mount",
+            "matrix": [
+                0.0,
+                -1.0,
+                -1.1102230246251568e-16,
+                0.0,
+                0.0,
+                -1.1102230246251568e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -375.8287216340129,
+                448.3643203547932,
+                -199.06930899743625,
+                1.0
+            ],
+            "assembly": "robot/7/15"
+        },
+        {
+            "component": "supporting_link_lower_mount",
+            "matrix": [
+                0.0,
+                -1.0,
+                -1.1102230246251568e-16,
+                0.0,
+                0.0,
+                -1.1102230246251568e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -375.8287216340127,
+                303.36432035479305,
+                -199.0693089974363,
+                1.0
+            ],
+            "assembly": "robot/7/16"
+        },
+        {
+            "component": "support_link",
+            "matrix": [
+                0.0,
+                -1.0,
+                -1.1102230246251568e-16,
+                0.0,
+                0.0,
+                -1.1102230246251568e-16,
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                -210.0,
+                375.86585365853676,
+                -25.749999999999975,
+                1.0
+            ],
+            "assembly": "robot/7/17"
+        },
+        {
+            "component": "phs_6_body",
+            "matrix": [
+                3.167687989052116e-16,
+                1.0,
+                -9.116728455328982e-16,
+                0.0,
+                0.7769503460580336,
+                3.2784084193288273e-16,
+                0.6295618792146671,
+                0.0,
+                0.6295618792146671,
+                -7.35232460507012e-16,
+                -0.7769503460580336,
+                0.0,
+                -233.30851038174657,
+                303.3658536585369,
+                -44.636856376436754,
+                1.0
+            ],
+            "assembly": "robot/7/18/0/0"
+        },
+        {
+            "component": "phs_6_ball",
+            "matrix": [
+                3.167687989052116e-16,
+                1.0,
+                -9.116728455328982e-16,
+                0.0,
+                0.7769503460580336,
+                3.2784084193288273e-16,
+                0.6295618792146671,
+                0.0,
+                0.6295618792146671,
+                -7.35232460507012e-16,
+                -0.7769503460580336,
+                0.0,
+                -210.0000000000056,
+                298.8658536585368,
+                -25.749999999996717,
+                1.0
+            ],
+            "assembly": "robot/7/18/0/1"
+        },
+        {
+            "component": "tie_rod_167mm",
+            "matrix": [
+                2.0815827390470813e-16,
+                1.0,
+                -8.886575136171219e-16,
+                0.0,
+                0.7769503460580334,
+                3.97736251305923e-16,
+                0.629561879214667,
+                0.0,
+                0.629561879214667,
+                -8.214912768254233e-16,
+                -0.7769503460580334,
+                0.0,
+                -290.4143608170121,
+                303.3658536585368,
+                -90.90965449871481,
+                1.0
+            ],
+            "assembly": "robot/7/18/1"
+        },
+        {
+            "component": "phs_6_body",
+            "matrix": [
+                -2.428951126438096e-16,
+                -1.0,
+                7.494879948163662e-16,
+                0.0,
+                -0.7769503460580338,
+                -2.8313162864101145e-16,
+                -0.6295618792146672,
+                0.0,
+                0.6295618792146671,
+                -9.077500931438351e-16,
+                -0.7769503460580338,
+                0.0,
+                -347.52021125227753,
+                303.3658536585367,
+                -137.18245262099282,
+                1.0
+            ],
+            "assembly": "robot/7/18/2/0"
+        },
+        {
+            "component": "phs_6_ball",
+            "matrix": [
+                -2.428951126438096e-16,
+                -1.0,
+                7.494879948163662e-16,
+                0.0,
+                -0.7769503460580338,
+                -2.8313162864101145e-16,
+                -0.6295618792146672,
+                0.0,
+                0.6295618792146671,
+                -9.077500931438351e-16,
+                -0.7769503460580338,
+                0.0,
+                -370.82872163401856,
+                307.86585365853676,
+                -156.0693089974328,
+                1.0
+            ],
+            "assembly": "robot/7/18/2/1"
+        }
+    ],
+    "coordinateSystem": "X forward, Y left, Z up",
+    "units": "mm"
+}

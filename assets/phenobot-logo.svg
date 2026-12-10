@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="288" viewBox="0 0 256 288" role="img" aria-labelledby="title desc">
+  <title id="title">PhenoBot droplet, sprout and gear emblem</title>
+  <desc id="desc">An original dark-green emblem combining an open droplet outline, five mechanical teeth and an organic three-leaf sprout. Transparent background.</desc>
+  <g fill="#174c38">
+    <!-- Open droplet: a curved silhouette with a rounded lower bowl. -->
+    <path d="M136 18C159 39 187 67 206 97C224 124 233 147 233 170C233 194 225 216 211 233L195 219C206 205 212 189 212 171C212 151 204 130 189 108C174 85 155 64 136 46C118 62 102 79 88 97L72 83C90 60 113 37 136 18Z"/>
+    <!-- Lower bowl is stepped into an offset mechanical sector. -->
+    <path d="M75 106C63 125 57 143 57 162C57 204 91 239 133 239C150 239 167 233 180 223L193 240C183 248 172 253 160 257L159 274L134 277L127 261C119 261 111 260 103 257L91 270L68 260L70 242C64 237 59 232 54 225L36 227L25 204L38 192C35 184 34 176 34 168L17 161L20 136L38 134C41 124 46 114 53 104L75 106Z"/>
+    <!-- Organic sprout: a gently curving stem and three separate leaves. -->
+    <path d="M124 218C128 189 130 160 130 123C130 118 134 114 139 115C144 116 147 120 146 126C143 162 140 193 135 221Z"/>
+    <path d="M132 182C111 181 96 166 93 144C115 144 132 156 136 175C136 179 135 181 132 182Z"/>
+    <path d="M142 158C141 135 155 117 178 109C181 132 168 153 147 160Z"/>
+    <path d="M137 122C124 105 125 85 139 67C153 85 154 106 141 122Z"/>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+{
+  "name": "PhenoBot V5.2",
+  "proposalUrl": "https://drive.google.com/file/d/1I-LG4iceLeW8VyKAyH5ODPgv3LwEFxFW/view",
+  "institution": "University of Dhaka",
+  "department": "Department of Robotics and Mechatronics Engineering",
+  "team": [
+    {
+      "name": "Dr. Md Mehedi Hasan",
+      "role": "Principal Investigator",
+      "profileUrl": "https://avis-res-lab.github.io/members/1-mm-hasan.html",
+      "photo": "./assets/team/mehedi-hasan.jpg"
+    },
+    {
+      "name": "Dr. Shamim Ahmed Deowan",
+      "role": "Co-Investigator",
+      "profileUrl": "https://du.ac.bd/body/faculty_details/RME/2151",
+      "photo": "./assets/team/shamim-deowan.jpeg"
+    },
+    {
+      "name": "Junayed Ahmed",
+      "role": "Research Assistant",
+      "profileUrl": "https://avis-res-lab.github.io/members/12-junayed-ahmed.html",
+      "photo": "./assets/team/junayed-ahmed.jpg"
+    },
+    {
+      "name": "Aesope Hasan",
+      "role": "Research Assistant",
+      "profileUrl": "https://avis-res-lab.github.io/members/8-aesope-hasan.html",
+      "photo": "./assets/team/aesope-hasan.png"
+    }
+  ],
+  "specifications": {
+    "widthBarCurrentMm": 800,
+    "widthBarMinimumMm": 750,
+    "widthBarMaximumMm": 1200,
+    "shockStrokeMm": 30,
+    "motors": 4,
+    "printedMaterial": "PLA"
+  },
+  "lab": "AVIS Research Lab",
+  "contact": {
+    "labUrl": "https://avis-res-lab.github.io/",
+    "address": "Room 1010, Science Complex Building, Shahid Minar Road, University of Dhaka, Bangladesh"
+  },
+  "heroMedia": {
+    "mode": "webgl",
+    "videoUrl": ""
+  }
+}
