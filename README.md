@@ -4,6 +4,8 @@ PhenoBot is the ground rover being developed for **FieldPhenoBot: Developing an 
 
 The project is based at [AVIS Research Lab](https://avis-res-lab.github.io/), Department of Robotics and Mechatronics Engineering, **University of Dhaka**, with institutional and laboratory support from the university and the Centre for Advanced Research in Sciences (CARS).
 
+Visit our website here for more details: https://avis-res-lab.github.io/PhenoBot_2026/
+
 <!-- ![PhenoBot V5.2 mechanical design showing the adjustable frame, four wheels and suspension](assets/robot-hero.png) -->
 
 ## Robot and research overview
